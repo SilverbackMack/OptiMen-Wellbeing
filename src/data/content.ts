@@ -149,7 +149,7 @@ export const ALL_ARTICLES: Article[] = [
           "Low mood or depression: feeling flat, losing interest in things and feeling drained often go together",
           "Alcohol: a few drinks may help you nod off, but they make sleep lighter and more broken",
           "Caffeine too late in the day, which can keep you awake or stop you sleeping deeply",
-          "Not moving enough: it sounds backwards, but inactive men usually feel more tired, not less",
+          "Not moving enough: it sounds backwards, but the NHS recommends regular exercise to help with tiredness",
           "Some medicines: the British Heart Foundation notes that beta blockers, water tablets, sleeping tablets and some anxiety medicines can all leave you drowsy"
         ]
       },
@@ -168,7 +168,7 @@ export const ALL_ARTICLES: Article[] = [
           "If lifestyle changes don't help, there may be a physical cause. Some of the main ones are:"
         ],
         "bullets": [
-          "Iron deficiency anaemia: tiredness, lack of energy, shortness of breath, a pounding or fluttering heartbeat, and paler skin. In men, the NHS notes it can be caused by bleeding in the stomach or bowel, so it always needs checking",
+          "Iron deficiency anaemia: tiredness, lack of energy, shortness of breath, a pounding or fluttering heartbeat, and paler skin. The NHS says bleeding in the stomach or gut is a common cause, so in men it always needs checking",
           "Underactive thyroid: feeling extremely tired, feeling cold more than usual, putting on weight, constipation, low mood and dry skin or hair. Symptoms usually creep up slowly",
           "Diabetes: feeling very thirsty, peeing more than usual (especially at night) and losing weight without trying",
           "Heart problems: the British Heart Foundation calls heart conditions one of the most overlooked causes of ongoing tiredness. Heart failure, for example, can cause breathlessness and feeling tired most of the time",
@@ -186,7 +186,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         "heading": "What You Can Do Yourself",
         "paragraphs": [
-          "The NHS recommends a few simple steps. Give them 2 to 3 weeks before judging whether they've worked:"
+          "The NHS recommends a few simple steps. Try them for a few weeks:"
         ],
         "bullets": [
           "Aim for 6 to 9 hours of sleep, going to bed and getting up at the same times every day, weekends included",
