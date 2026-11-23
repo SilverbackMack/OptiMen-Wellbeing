@@ -91,6 +91,146 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "why-am-i-always-tired-men",
+    "publishOn": "2026-12-10",
+    "title": "Why Am I Always Tired? Common Causes in Men and When to See a GP",
+    "metaTitle": "Why Am I Always Tired? Causes in Men and When to See a GP | OptiMen Wellbeing",
+    "metaDescription": "Why am I always tired? The common causes in men, from sleep and stress to sleep apnoea and anaemia, what you can do, and when to see a GP.",
+    "summary": "Feeling tired all the time is very common. Usually it's down to sleep, stress or lifestyle, but sometimes it's a sign of something treatable like sleep apnoea, anaemia or an underactive thyroid. Here's how to work out which, and when to get checked.",
+    "pillar": "sleep",
+    "pillarLabel": "Sleep",
+    "readTime": "8 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Sleep & Recovery Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Most tiredness comes from poor sleep, stress, low mood or lifestyle habits like alcohol, caffeine and too little exercise.",
+      "Loud snoring, gasping in your sleep and feeling exhausted in the day can be signs of sleep apnoea, which is treatable.",
+      "Anaemia, an underactive thyroid, diabetes and some heart conditions can all cause tiredness. A GP can check with simple blood tests.",
+      "See a GP if you've felt tired for a few weeks and don't know why, or if it's affecting your daily life.",
+      "If low mood is behind it and you're struggling, call Samaritans free on 116 123, any time, or NHS 111."
+    ],
+    "protocolSteps": [
+      "Aim for 6 to 9 hours of sleep, going to bed and getting up at the same times each day.",
+      "Cut back on alcohol, and avoid caffeine, big meals and hard exercise in the couple of hours before bed.",
+      "Get moving most days, even a brisk 20-minute walk, and put screens away an hour before sleep.",
+      "Keep a 2-week diary of your sleep, energy, alcohol and mood to take to your GP.",
+      "Book a GP appointment if you're still tired after a few weeks of changes, or sooner if you have weight loss, mood changes or snoring with gasping.",
+      "Don't drive if you feel very sleepy, and ask your GP about the DVLA if you're diagnosed with sleep apnoea."
+    ],
+    "references": [
+      "NHS: Tiredness and fatigue, nhs.uk/symptoms/tiredness-and-fatigue.",
+      "NHS: Sleep apnoea, nhs.uk/conditions/sleep-apnoea.",
+      "NHS: Underactive thyroid (hypothyroidism), nhs.uk.",
+      "NHS: Iron deficiency anaemia, nhs.uk.",
+      "NHS: Help for suicidal thoughts, nhs.uk.",
+      "British Heart Foundation: Why am I always tired?, Heart Matters, bhf.org.uk (September 2025).",
+      "Samaritans: Talk to us on the phone, samaritans.org."
+    ],
+    "sections": [
+      {
+        "heading": "Why Am I Always Tired?",
+        "paragraphs": [
+          "Why am I always tired? If you're asking that, you're far from alone. Lots of men feel worn out and put it down to work, kids or age, and push on.",
+          "Most of the time, tiredness has an everyday cause you can fix yourself. The NHS lists the usual suspects as not getting enough sleep, an unhealthy lifestyle, and stress, depression and life's challenges. But sometimes it's a sign of a treatable health problem. This guide helps you work out which."
+        ]
+      },
+      {
+        "heading": "The Everyday Causes",
+        "paragraphs": [
+          "Start here, because these explain most tiredness:"
+        ],
+        "bullets": [
+          "Too little or poor-quality sleep: late nights, a restless baby, shift work, or lying awake worrying",
+          "Stress: a heavy workload, money worries or problems at home keep your body on alert, even when you're resting",
+          "Low mood or depression: feeling flat, losing interest in things and feeling drained often go together",
+          "Alcohol: a few drinks may help you nod off, but they make sleep lighter and more broken",
+          "Caffeine too late in the day, which can keep you awake or stop you sleeping deeply",
+          "Not moving enough: it sounds backwards, but inactive men usually feel more tired, not less",
+          "Some medicines: the British Heart Foundation notes that beta blockers, water tablets, sleeping tablets and some anxiety medicines can all leave you drowsy"
+        ]
+      },
+      {
+        "heading": "Why Am I Tired Even After a Full Night's Sleep?",
+        "paragraphs": [
+          "If you're spending enough hours in bed but still wake up exhausted, the problem may be the quality of your sleep rather than the amount.",
+          "One common culprit is obstructive sleep apnoea. This is when your breathing stops and starts while you sleep. The NHS lists the main signs as loud snoring, making gasping, snorting or choking noises, waking up a lot in the night, and feeling very tired during the day. You might also wake with a headache, or struggle to concentrate.",
+          "You're more likely to have it if you're overweight, have a large neck, are getting older, drink alcohol or smoke. Often it's a partner who notices first.",
+          "Sleep apnoea matters because it's linked to a higher chance of accidents caused by tiredness, including car crashes. The NHS says you may need to tell the DVLA, and that if it's confirmed and you're very sleepy, you must not drive until your symptoms are under control. The good news is that it's treatable, so it's worth getting checked."
+        ]
+      },
+      {
+        "heading": "Medical Causes of Tiredness",
+        "paragraphs": [
+          "If lifestyle changes don't help, there may be a physical cause. Some of the main ones are:"
+        ],
+        "bullets": [
+          "Iron deficiency anaemia: tiredness, lack of energy, shortness of breath, a pounding or fluttering heartbeat, and paler skin. In men, the NHS notes it can be caused by bleeding in the stomach or bowel, so it always needs checking",
+          "Underactive thyroid: feeling extremely tired, feeling cold more than usual, putting on weight, constipation, low mood and dry skin or hair. Symptoms usually creep up slowly",
+          "Diabetes: feeling very thirsty, peeing more than usual (especially at night) and losing weight without trying",
+          "Heart problems: the British Heart Foundation calls heart conditions one of the most overlooked causes of ongoing tiredness. Heart failure, for example, can cause breathlessness and feeling tired most of the time",
+          "Low vitamin D: the British Heart Foundation says it affects around 1 in 5 adults, and suggests asking your GP about a test if you're always tired",
+          "After an illness: tiredness can hang around for a while after infections like COVID-19 or glandular fever"
+        ]
+      },
+      {
+        "heading": "Can Tiredness Be a Sign of Something Serious?",
+        "paragraphs": [
+          "Usually it isn't. But tiredness that's new, doesn't go away, or comes with other symptoms is worth getting checked, especially if you're losing weight without trying.",
+          "The aim isn't to worry you. Most of the conditions above are common and treatable, often with tablets or simple changes. The sooner you find out, the sooner you get your energy back."
+        ]
+      },
+      {
+        "heading": "What You Can Do Yourself",
+        "paragraphs": [
+          "The NHS recommends a few simple steps. Give them 2 to 3 weeks before judging whether they've worked:"
+        ],
+        "bullets": [
+          "Aim for 6 to 9 hours of sleep, going to bed and getting up at the same times every day, weekends included",
+          "Put screens away for the hour before bed",
+          "Avoid caffeine, food and exercise in the couple of hours before sleep",
+          "Eat a healthy diet and exercise regularly. Even a brisk walk helps",
+          "Don't smoke, and don't drink too much alcohol",
+          "Talk to someone about stress or worries rather than carrying them alone"
+        ]
+      },
+      {
+        "heading": "When to See a GP About Tiredness",
+        "paragraphs": [
+          "The NHS says to see a GP if:"
+        ],
+        "bullets": [
+          "You've been feeling tired for a few weeks and you're not sure why",
+          "Your tiredness is affecting your daily life",
+          "You're tired and also losing weight or noticing changes in your mood",
+          "You've been told you make gasping, snorting or choking noises in your sleep"
+        ]
+      },
+      {
+        "heading": "What Will the GP Do?",
+        "paragraphs": [
+          "Your GP will ask about your sleep, work, mood, drinking and any other symptoms. Taking a short diary of your sleep and energy over a couple of weeks makes this easier.",
+          "They may suggest blood tests to check for anaemia, diabetes and thyroid problems. The British Heart Foundation suggests asking about vitamin D too. If sleep apnoea is likely, you may be referred to a sleep clinic. Depending on the cause, help might include treatment for the condition, advice on sleep, or talking therapies such as CBT."
+        ]
+      },
+      {
+        "heading": "Get Help Now If You're Struggling",
+        "paragraphs": [
+          "Sometimes exhaustion is a sign that things are getting on top of you. If you're feeling low, hopeless or can't cope, you don't have to wait for a GP appointment.",
+          "Call Samaritans free on 116 123. They're open 24 hours a day, every day, and you can talk about anything. You can also call NHS 111 for help finding the right support.",
+          "Call 999 or go to A&E if:"
+        ],
+        "bullets": [
+          "You have chest pain, or you suddenly feel very short of breath",
+          "You have seriously harmed yourself, or you feel you might act on thoughts of ending your life"
+        ]
+      }
+    ]
+  },
+  {
     id: 'nhs-health-check-at-40',
     publishOn: '2026-11-30',
     title: 'NHS Health Check at 40: What You Get, What It Misses and How to Book',
@@ -2857,32 +2997,137 @@ export const ALL_ARTICLES: Article[] = [
     ]
   },
   {
-    id: 'vo2-max-longevity-correlation',
-    title: 'VO2 Max: The Single Strongest Predictor of Healthspan in Men',
-    summary: 'Clinical cohort studies show high cardiorespiratory fitness provides a greater hazard ratio reduction than smoking cessation or blood pressure control.',
-    pillar: 'fitness',
-    pillarLabel: 'Fitness',
-    readTime: '7 min read',
-    publishedDate: 'August 2026',
-    author: {
-      name: 'OptiMen Performance Team',
-      credentials: 'Cardiorespiratory Longevity Review',
-      role: 'Evidence Review Team'
+    "id": "vo2-max-longevity-correlation",
+    "title": "What Is VO2 Max and How Do You Improve It? A Plain-English Guide for Men",
+    "metaTitle": "What Is VO2 Max and How Do You Improve It? | OptiMen Wellbeing",
+    "metaDescription": "What is VO2 max, why does it matter for a long life, and how do you improve it? A plain-English guide for men, with a simple weekly plan.",
+    "summary": "VO2 max is a measure of how fit your heart and lungs are. Large studies link higher fitness with a longer life, and most men can raise theirs within a few months. Here's what it means, how to check it, and a simple plan to improve it.",
+    "pillar": "fitness",
+    "pillarLabel": "Fitness",
+    "readTime": "7 min read",
+    "publishedDate": "November 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Exercise & Fitness Synthesis",
+      "role": "Evidence Review Team"
     },
-    keyTakeaways: [
-      'Moving from the bottom 25% of VO2 max to the top 2.5% provides a 5x reduction in all-cause mortality.',
-      'Building VO2 max requires combining regular Zone 2 volume with weekly high-intensity Norwegian 4×4 intervals.',
-      'Maintaining cardiorespiratory capacity keeps functional biological age 10–20 years younger.'
+    "keyTakeaways": [
+      "VO2 max is the most oxygen your body can use during hard exercise. It's a good measure of how fit your heart and lungs are.",
+      "In a study of more than 120,000 people, the fittest had about 80% lower risk of dying during follow-up than the least fit.",
+      "It tends to drop by about 5 to 10% per decade after 30, but training slows that down.",
+      "Beginners can often improve it by 10 to 15% in a few months with a mix of steady cardio and some harder intervals.",
+      "If you get chest pain, dizziness or severe breathlessness when you exercise, stop and get checked before you push harder."
     ],
-    protocolSteps: [
-      'Get a lab-based metabolic cart test or a validated 12-minute Cooper run baseline.',
-      'Dedicate 1 day per week to 4 × 4-minute intervals at 90–95% max heart rate with 3-minute active recoveries.',
-      'Track resting heart rate and recovery heart rate 1 minute post-exercise as proxy metrics.'
+    "protocolSteps": [
+      "Get a rough baseline: note the VO2 max estimate on your watch, or time how far you can walk or run in 12 minutes.",
+      "Build up to the NHS target of 150 minutes of moderate activity a week, such as brisk walking, cycling or rowing.",
+      "Once that feels comfortable, add one interval session a week: 4 hard efforts of 4 minutes, with 3 minutes of easy movement in between.",
+      "Add strength exercises on at least 2 days a week.",
+      "Re-test every 8 to 12 weeks. Look at the trend, not one reading.",
+      "Stop and get medical help if you have chest pain, severe breathlessness or dizziness."
     ],
-    references: [
-      'Mandsager K, et al. Association of Cardiorespiratory Fitness With Long-term Mortality. JAMA Netw Open. 2018;1(6):e183605.',
-      'Ross R, et al. Importance of Cardiorespiratory Fitness in Clinical Practice: A Scientific Statement. Circulation. 2016;134(24):e653–e699.'
-    ]
+    "references": [
+      "NHS: Physical activity guidelines for adults aged 19 to 64, nhs.uk.",
+      "Cleveland Clinic: What Is VO2 Max and How To Calculate It, health.clevelandclinic.org (2026).",
+      "Mandsager K, Harb S, Cremer P, et al. Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing. JAMA Netw Open. 2018;1(6):e183605.",
+      "Cleveland Clinic Newsroom: Cleveland Clinic research shows better cardiorespiratory fitness correlates to a longer life, 19 October 2018.",
+      "American College of Cardiology: Cardiorespiratory Fitness and Long-Term Mortality (journal scan of Mandsager et al.), acc.org, 2019.",
+      "Kodama S, Saito K, Tanaka S, et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis. JAMA. 2009;301(19):2024-2035.",
+      "Helgerud J, et al. Differential response to aerobic endurance training at different intensities. Med Sci Sports Exerc. 2006;38(5 Suppl). Summary at coachsci.sdsu.edu."
+    ],
+    "sections": [
+      {
+        "heading": "What Is VO2 Max?",
+        "paragraphs": [
+          "What is VO2 max, and how do you improve it? In simple terms, VO2 max is the most oxygen your body can take in and use when you're exercising as hard as you can. The harder your heart, lungs and muscles can work together, the higher it is.",
+          "It's measured in millilitres of oxygen per kilogram of body weight per minute, written as ml/kg/min. Because it's measured per kilogram, losing body fat can raise your score, even before you get fitter.",
+          "Doctors and scientists call this cardiorespiratory fitness. It's one of the best single measures of how fit your heart and lungs are."
+        ]
+      },
+      {
+        "heading": "Why Does VO2 Max Matter?",
+        "paragraphs": [
+          "Because fitter men tend to live longer. In 2018, doctors at the Cleveland Clinic in the US looked at 122,007 people who had done a treadmill fitness test between 1991 and 2014. The fittest group, the top 2.5% for their age and sex, had about 80% lower risk of dying during follow-up than the least fit. There was no point where more fitness stopped helping.",
+          "The researchers found that being unfit was linked to as much risk as, or more than, well-known risks like smoking, diabetes and heart disease.",
+          "A 2009 review pulled together 33 studies of over 100,000 healthy men and women. For every small step up in fitness, roughly the same as being able to jog 1 km/h faster, the risk of dying fell by about 13%, and the risk of heart disease by about 15%.",
+          "One honest caveat: these studies show a strong link, not proof that fitness alone causes the longer life. Fitter people may differ in other ways too. But the link is consistent across many studies, and getting fitter has plenty of other benefits anyway."
+        ]
+      },
+      {
+        "heading": "What Is a Good VO2 Max for My Age?",
+        "paragraphs": [
+          "There isn't one magic number. What counts as good depends on your age and sex, and different charts use slightly different cut-offs. Men tend to score higher than women of the same age.",
+          "It's more useful to ask how you compare with other men your age, and whether your number is going up or down. Most fitness watches do this for you, showing your estimate as a rating such as 'fair', 'good' or 'excellent' for your age.",
+          "Your genes play a big part too. Cleveland Clinic says around 40 to 50% of your VO2 max is down to genetics. You can't change that part, but you can change the rest."
+        ]
+      },
+      {
+        "heading": "Does VO2 Max Drop With Age?",
+        "paragraphs": [
+          "Yes. VO2 max tends to fall after about age 30, dropping by roughly 5 to 10% per decade. That's one reason everyday things like stairs or hills can start to feel harder in your 40s and 50s.",
+          "The good news is that training slows the slide. A fit 55-year-old can easily have a higher VO2 max than an inactive 35-year-old. The earlier you start, the more you have in the bank."
+        ]
+      },
+      {
+        "heading": "How Do You Measure VO2 Max?",
+        "paragraphs": [
+          "The most accurate test is done in a lab or sports clinic. You walk, run or cycle while wearing a mask that measures the air you breathe, and the effort gets harder until you can't go on. It's the gold standard, but it costs money and isn't something most men need.",
+          "Simpler options give a rough estimate:"
+        ],
+        "bullets": [
+          "Fitness watches and trackers estimate it from your heart rate and pace. Cleveland Clinic says the numbers aren't exact but are usually fairly close",
+          "A 12-minute test: walk or run as far as you can in 12 minutes on a flat route, and note the distance",
+          "Shuttle run or cycling tests at a gym or sports centre"
+        ]
+      },
+      {
+        "heading": "How Do You Improve Your VO2 Max?",
+        "paragraphs": [
+          "The best results come from a mix of steady cardio and some harder intervals. Cleveland Clinic says beginners can often improve their VO2 max by 10 to 15% in just a few months.",
+          "Start with the basics. The NHS recommends at least 150 minutes of moderate activity a week, or 75 minutes of vigorous activity, plus strength exercises on at least 2 days. Moderate means you can still talk, but not sing. Brisk walking, cycling and rowing all count.",
+          "Then add some harder work. One well-known method is the '4x4' interval session, developed by Norwegian researchers. In one of their studies, young men trained 3 times a week for 8 weeks. The group doing 4 minutes at 90 to 95% of their maximum heart rate, with 3 minutes of easier movement in between, improved their VO2 max by about 8%. That was more than the groups doing steady, easier running.",
+          "Here's a simple 4x4 session you can do on a bike, rower, treadmill or hill:"
+        ],
+        "bullets": [
+          "Warm up for 10 minutes at an easy pace",
+          "Go hard for 4 minutes: you should only be able to say a few words at a time",
+          "Recover for 3 minutes at an easy pace, keeping moving",
+          "Repeat until you've done 4 hard efforts",
+          "Cool down for 5 minutes"
+        ]
+      },
+      {
+        "heading": "A Simple Week to Build Your VO2 Max",
+        "paragraphs": [
+          "You don't need to train like an athlete. For a busy man, a week like this is plenty:"
+        ],
+        "bullets": [
+          "2 or 3 steady sessions of 30 to 45 minutes, such as brisk walks, easy bike rides or a steady row",
+          "1 interval session, such as the 4x4 above, once you're comfortable with regular exercise",
+          "2 short strength sessions, using weights, resistance bands or your own body weight",
+          "More everyday movement: stairs, walking calls, a walk after dinner"
+        ]
+      },
+      {
+        "heading": "When to Check With a Doctor First",
+        "paragraphs": [
+          "Exercise is safe for most men, and staying inactive carries far bigger risks. But hard intervals put real strain on your heart, so build up gradually. Speak to your GP before you start harder training if you have a heart condition, high blood pressure, or other long-term health problems, or if you haven't exercised for a long time.",
+          "See a GP if you notice you're getting more breathless than you'd expect, or your fitness drops suddenly for no clear reason.",
+          "Stop exercising and call 999 straight away if you have:"
+        ],
+        "bullets": [
+          "Chest pain that feels tight, heavy or like squeezing",
+          "Chest pain that spreads to your arms, neck, jaw or back",
+          "Severe difficulty breathing",
+          "Feeling faint, dizzy, sick or sweaty along with chest pain"
+        ]
+      }
+    ],
+    "affiliateCta": {
+      "url": "https://www.amazon.co.uk/s?k=GPS+running+watch+heart+rate&tag=insightdigita-21",
+      "label": "Compare GPS sports watches with heart rate on Amazon UK",
+      "note": "Affiliate link: as an Amazon Associate OptiMen Wellbeing earns from qualifying purchases, at no extra cost to you."
+    }
   },
   {
     id: 'black-friday-mens-health-deals-2026',
