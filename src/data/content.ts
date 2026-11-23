@@ -3014,7 +3014,7 @@ export const ALL_ARTICLES: Article[] = [
     "keyTakeaways": [
       "VO2 max is the most oxygen your body can use during hard exercise. It's a good measure of how fit your heart and lungs are.",
       "In a study of more than 120,000 people, the fittest had about 80% lower risk of dying during follow-up than the least fit.",
-      "It tends to drop by about 5 to 10% per decade after 30, but training slows that down.",
+      "It tends to drop by about 5 to 10% per decade after 30, but regular training helps you stay fitter for longer.",
       "Beginners can often improve it by 10 to 15% in a few months with a mix of steady cardio and some harder intervals.",
       "If you get chest pain, dizziness or severe breathlessness when you exercise, stop and get checked before you push harder."
     ],
@@ -3065,7 +3065,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "Does VO2 Max Drop With Age?",
         "paragraphs": [
           "Yes. VO2 max tends to fall after about age 30, dropping by roughly 5 to 10% per decade. That's one reason everyday things like stairs or hills can start to feel harder in your 40s and 50s.",
-          "The good news is that training slows the slide. A fit 55-year-old can easily have a higher VO2 max than an inactive 35-year-old. The earlier you start, the more you have in the bank."
+          "The good news is that the part of your VO2 max you can train stays trainable at any age. Regular exercise means you start from a higher level, so any drop matters less in daily life."
         ]
       },
       {
