@@ -91,6 +91,269 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "why-do-i-pee-so-much-at-night-men",
+    "publishOn": "2026-12-17",
+    "title": "Why Do I Pee So Much at Night? Common Causes in Men and When to See a GP",
+    "metaTitle": "Why Do I Pee So Much at Night? Causes in Men and When to Worry | OptiMen Wellbeing",
+    "metaDescription": "Why do I pee so much at night? What's normal, the common causes in men, from evening drinks to an enlarged prostate, what helps, and when to see a GP.",
+    "summary": "Getting up in the night to pee is common, and it gets more common with age. Often it's down to what and when you drink, but it can also be a sign of an enlarged prostate, a bladder problem, diabetes or a heart problem. Here's what's normal, what helps and when to get checked.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "8 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Prostate & Urological Health Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Waking once a night to pee is normal for adults, and it often becomes more frequent as you get older.",
+      "Common causes include drinking late in the evening, caffeine and alcohol, making more urine at night as you age, and an enlarged prostate.",
+      "An enlarged prostate is very common in men over 50. It isn't cancer and doesn't raise your risk of prostate cancer, but the symptoms overlap, so get checked.",
+      "Try having your last drink earlier and cutting back on caffeine and alcohol, but don't cut down on fluids overall.",
+      "Get an urgent GP appointment or call NHS 111 if there's blood in your pee, it hurts to pee, or you can't pee at all."
+    ],
+    "protocolSteps": [
+      "Keep a 3-day record of what you drink and when you pee, day and night, to take to your GP.",
+      "Move your last drink earlier in the evening, for example 8pm instead of 10pm, without cutting your total fluids.",
+      "Cut back on tea, coffee, cola and alcohol, especially later in the day.",
+      "If your ankles swell, put your feet up for a while in the afternoon or evening.",
+      "Book a GP appointment if you're peeing more often, struggling to pee, or getting up more than you used to.",
+      "Don't stop any prescribed medicines, such as water tablets, without talking to your GP first."
+    ],
+    "references": [
+      "NHS: Enlarged prostate, nhs.uk/conditions/enlarged-prostate (last reviewed April 2025).",
+      "NHS: Symptoms of prostate cancer, nhs.uk/conditions/prostate-cancer/symptoms (last reviewed July 2025).",
+      "Guy's and St Thomas' NHS Foundation Trust: Nocturia (getting up at night to pee), patient information (February 2024).",
+      "Oxford Health NHS Foundation Trust, Bladder and Bowel Service: Understanding nocturia (September 2025).",
+      "British Association of Urological Surgeons (BAUS): Getting up at night to pass urine (nocturnal polyuria), patient leaflet 20/021 (2020)."
+    ],
+    "sections": [
+      {
+        "heading": "Why Do I Pee So Much at Night?",
+        "paragraphs": [
+          "Why do I pee so much at night? It's a question a lot of men start asking in their 40s and 50s, usually at about 3am, on the way back from the bathroom.",
+          "Waking up in the night to pee has a name: nocturia. It's common, and it often gets more common as you get older. Most of the time the cause is simple, like a cup of tea too late in the evening. But sometimes it's a sign of something worth treating, such as an enlarged prostate. This guide explains what's normal, the likely causes, and when to see a GP."
+        ]
+      },
+      {
+        "heading": "How Many Times a Night Is Normal?",
+        "paragraphs": [
+          "According to Oxford Health NHS Foundation Trust's bladder service, it's normal for adults to wake once a night to pee, and this often increases with age. Guy's and St Thomas' notes that older people commonly get up twice a night, and Oxford Health says getting up three times a night can be normal for someone over 80.",
+          "So the number on its own matters less than the change. If you used to sleep through and now you're up two or three times a night in your 40s or 50s, or it's getting worse, that's worth looking into."
+        ]
+      },
+      {
+        "heading": "Common Causes of Peeing at Night",
+        "paragraphs": [
+          "There are three broad reasons: your body makes too much urine at night, your bladder can't hold as much, or something else wakes you and you go because you're up anyway. In practice the causes include:"
+        ],
+        "bullets": [
+          "Drinking a lot in the evening, especially tea, coffee, cola or alcohol",
+          "Eating water-rich food late in the day, such as fruit, salad, pasta or rice",
+          "Age: your body makes less of a hormone (ADH) that slows urine production at night, so you make more urine while you sleep",
+          "An enlarged prostate pressing on the tube you pee through, so your bladder doesn't empty properly",
+          "Bladder problems, such as an overactive bladder or a urine infection",
+          "Fluid that builds up in your legs and ankles during the day, which goes back into your bloodstream when you lie down and comes out as urine",
+          "Medical conditions, including diabetes and heart problems",
+          "Sleep problems: poor sleep, worry or obstructive sleep apnoea can wake you, and then you notice your bladder",
+          "Some medicines, such as water tablets (diuretics), especially if taken later in the day"
+        ]
+      },
+      {
+        "heading": "Is Peeing at Night a Sign of Prostate Problems?",
+        "paragraphs": [
+          "It can be. The NHS lists needing to pee more often or urgently, including getting up in the night, as one of the main symptoms of an enlarged prostate. Others include difficulty starting to pee, a weak or stop-start flow, feeling you haven't fully emptied your bladder, and dribbling afterwards.",
+          "An enlarged prostate is very common, especially in men over 50, and isn't usually serious. The NHS is clear that it isn't caused by prostate cancer and doesn't increase your risk of getting it.",
+          "The catch is that prostate cancer can cause similar peeing changes, although it often has no symptoms at first. You can't tell the difference yourself, so if your peeing has changed, see a GP. They may offer a PSA blood test as part of the check. Our guides to the enlarged prostate and the PSA test explain more."
+        ]
+      },
+      {
+        "heading": "Can Peeing at Night Be a Sign of Diabetes?",
+        "paragraphs": [
+          "Guy's and St Thomas' lists diabetes among the medical conditions that can cause nocturia. If you're also very thirsty, tired, or losing weight without trying, mention it to your GP. A simple test can check."
+        ]
+      },
+      {
+        "heading": "How to Stop Peeing So Much at Night",
+        "paragraphs": [
+          "These steps, drawn from NHS and urology advice, help many men. Give them a couple of weeks:"
+        ],
+        "bullets": [
+          "Have your last drink earlier. Guy's and St Thomas' suggests, for example, 8pm instead of 10pm",
+          "Don't cut your total fluids. The NHS warns that drinking too little can lead to urine infections. Cutting back only helps if you drink a lot now",
+          "Cut down on caffeine and alcohol, as both the NHS and Guy's and St Thomas' advise",
+          "Eat water-rich foods earlier in the day",
+          "If your ankles swell, put your feet up for an hour or so in the afternoon or evening, and walk more during the day",
+          "If the flow is slow, wait a moment and try again rather than straining",
+          "Keep your bedroom dark, quiet and cool so you're less likely to wake",
+          "If you take water tablets, ask your GP whether you could take them earlier. Don't stop any medicine without advice"
+        ]
+      },
+      {
+        "heading": "What Will the GP Do?",
+        "paragraphs": [
+          "Try not to feel embarrassed. GPs talk about this every day. They'll ask about your symptoms, your drinking habits and any medicines you take.",
+          "The NHS says your GP may ask you to keep a 3-day record of what you drink and how often you pee, test a urine sample, and offer a PSA blood test. They may also examine your prostate by gently feeling it through your bottom. Some men are referred for further tests, such as a urine flow test or a bladder scan."
+        ]
+      },
+      {
+        "heading": "Treatment for Getting Up at Night to Pee",
+        "paragraphs": [
+          "Treatment depends on the cause. For an enlarged prostate with mild symptoms, lifestyle changes usually come first. If symptoms are more troublesome, a GP may suggest medicines that relax the prostate or shrink it, and surgery is an option if those don't help.",
+          "If you make too much urine at night, a doctor may change when you take a water tablet, or in some cases prescribe a medicine that reduces night-time urine. That isn't suitable for everyone, as it can occasionally cause low sodium levels in the blood, so it needs a doctor's supervision.",
+          "Treating an underlying problem, such as diabetes, a urine infection or sleep apnoea, often helps the night-time trips too."
+        ]
+      },
+      {
+        "heading": "When to See a GP, and When It's Urgent",
+        "paragraphs": [
+          "See a GP if you have difficulty peeing, you need to pee more often, or getting up at night is affecting your sleep. Also see a GP if you have lower back pain or are losing weight without trying, alongside changes in your peeing.",
+          "Ask for an urgent GP appointment or contact NHS 111 if:"
+        ],
+        "bullets": [
+          "You have blood in your pee (it may look pink, red or brown)",
+          "It hurts to pee",
+          "You can't pee at all"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seasonal-affective-disorder-men",
+    "publishOn": "2026-12-14",
+    "title": "Seasonal Affective Disorder Symptoms in Men: Signs of Winter Depression and What Helps",
+    "metaTitle": "Seasonal Affective Disorder Symptoms in Men: Signs and Help | OptiMen Wellbeing",
+    "metaDescription": "Seasonal affective disorder symptoms explained: how to tell SAD from the winter blues, what helps, whether light boxes work, and when to see a GP.",
+    "summary": "Seasonal affective disorder (SAD) is a type of depression that usually comes in winter and lifts in spring. It's real, it's treatable, and men often miss it. Here are the signs, what you can do yourself, and when to get help.",
+    "pillar": "mindset",
+    "pillarLabel": "Mindset",
+    "readTime": "8 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Mental Health & Stress Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "SAD is a type of depression that usually happens in winter and goes away in spring or summer.",
+      "Signs include low mood, losing interest in things, irritability, sleeping more, eating more and struggling to concentrate.",
+      "Daylight helps: get outside every day, keep moving, keep a regular sleep routine and stay in touch with people.",
+      "Light therapy helps some people but isn't usually available on the NHS because the evidence is limited. Talk to a GP first.",
+      "If you're struggling, call Samaritans free on 116 123, any time, or NHS 111. In an emergency, call 999."
+    ],
+    "protocolSteps": [
+      "Get outside in daylight every day, ideally in the morning, even for a short walk.",
+      "Keep regular bed and wake times, and put your phone away before bed.",
+      "Exercise most days and keep doing the things you usually enjoy, even if you don't feel like it.",
+      "Tell someone you trust how you're feeling.",
+      "See a GP if you think you have SAD, or refer yourself to NHS Talking Therapies.",
+      "If you have thoughts of suicide or self-harm, call Samaritans on 116 123 or NHS 111 now."
+    ],
+    "references": [
+      "NHS: Seasonal affective disorder (SAD), nhs.uk/mental-health/conditions/seasonal-affective-disorder-sad (last reviewed December 2025).",
+      "Mind: Seasonal affective disorder, treatment, mind.org.uk (September 2025).",
+      "nidirect: Seasonal affective disorder (SAD), nidirect.gov.uk.",
+      "NHS: Vitamin D, nhs.uk/conditions/vitamins-and-minerals/vitamin-d.",
+      "Samaritans: Contact us, samaritans.org."
+    ],
+    "sections": [
+      {
+        "heading": "What Is Seasonal Affective Disorder?",
+        "paragraphs": [
+          "If the dark months leave you flat, tired and short-tempered, it's worth knowing the seasonal affective disorder symptoms. Seasonal affective disorder, or SAD, is a type of depression that usually happens in winter and lifts in spring or summer. It's sometimes called winter depression.",
+          "Lots of men put it down to work, the weather or getting older, and just push through. But SAD is a recognised condition, it's treatable, and there's plenty you can do to feel better."
+        ]
+      },
+      {
+        "heading": "Seasonal Affective Disorder Symptoms",
+        "paragraphs": [
+          "The main sign, according to the NHS, is depression that comes in winter and goes away in summer. Symptoms can include:"
+        ],
+        "bullets": [
+          "Low mood",
+          "Losing interest in things you usually enjoy",
+          "Feeling guilty, hopeless or worthless",
+          "Feeling restless or irritable",
+          "Struggling to concentrate",
+          "Being hungrier and eating more than usual",
+          "Being more tired and sleeping more than usual",
+          "Thoughts of suicide or self-harm"
+        ]
+      },
+      {
+        "heading": "How Men Can Miss the Signs",
+        "paragraphs": [
+          "Depression doesn't always look like sadness. Feeling irritable, restless, wiped out or hungrier than usual are all on the NHS list, and they're easy to blame on dark mornings or a busy month at work.",
+          "If you notice you're snapping at people, sleeping in, losing interest in the gym or the pub, or reaching for comfort food every evening, and it happens around the same time each year, SAD is worth considering."
+        ]
+      },
+      {
+        "heading": "Is It SAD or Just the Winter Blues?",
+        "paragraphs": [
+          "Most people feel a bit lower when the days are short. The difference with SAD is that it affects your daily life, and it follows a pattern. A GP may diagnose SAD if you've had depression at the same time of year for 2 years or longer.",
+          "But you don't need to wait for a pattern before asking for help. As Mind puts it, it's OK to ask for help at any time. If you're struggling now, that's reason enough to talk to someone."
+        ]
+      },
+      {
+        "heading": "What Causes SAD?",
+        "paragraphs": [
+          "Nobody knows exactly. The NHS says it's thought to be linked to less daylight in winter. Less light may affect brain chemicals such as melatonin and serotonin, which help control your mood and your sleep pattern (your body clock).",
+          "Genes may play a part too. nidirect notes that some cases seem to run in families."
+        ]
+      },
+      {
+        "heading": "What You Can Do Yourself",
+        "paragraphs": [
+          "These steps come from NHS and nidirect advice, and they're worth starting today:"
+        ],
+        "bullets": [
+          "Get as much natural daylight as you can, and go outside every day while it's light",
+          "Sit near a window at work and at home if you can",
+          "Exercise regularly, ideally outdoors in daylight",
+          "Keep in touch with friends and family, and keep up your usual activities",
+          "Go to bed and get up at the same times every day",
+          "Don't drink too much alcohol",
+          "Don't use your phone or other screens right before bed"
+        ]
+      },
+      {
+        "heading": "Do Light Boxes Work for SAD?",
+        "paragraphs": [
+          "Light therapy means sitting near a special bright lamp, called a light box, for a set time each day. The NHS says it isn't usually available on the NHS because there isn't enough evidence to tell whether it works. But it also says many people find it helps.",
+          "If you want to try one, speak to a GP first. It may not be suitable if you have certain eye conditions or take medicines that make you more sensitive to light. If you buy one, the NHS says to check it's bright enough (10,000 lux is standard), UV-free and has a UKCA or CE mark."
+        ]
+      },
+      {
+        "heading": "Does Vitamin D Help SAD?",
+        "paragraphs": [
+          "The NHS doesn't list vitamin D as a treatment for SAD. Separately, it advises everyone in the UK to consider taking 10 micrograms of vitamin D a day in autumn and winter, for healthy bones and muscles. That's sensible advice in its own right, but don't rely on it to lift your mood."
+        ]
+      },
+      {
+        "heading": "How SAD Is Treated",
+        "paragraphs": [
+          "SAD is usually treated in the same way as other types of depression. The main options are talking therapies, such as cognitive behavioural therapy (CBT), and antidepressant medicines. A GP will talk through what's likely to suit you. Mind notes that some people are advised to start treatment a few weeks before their symptoms usually begin, to stop them coming back each winter.",
+          "In England, if you're 18 or over (16 or over in some areas), you can refer yourself to NHS Talking Therapies without seeing a GP first."
+        ]
+      },
+      {
+        "heading": "When to See a GP",
+        "paragraphs": [
+          "See a GP if you think you might have SAD, or if you've already been diagnosed and treatment isn't helping. You don't have to have it all worked out before you go. Saying \"I've felt low and wiped out since October\" is a perfectly good start."
+        ]
+      },
+      {
+        "heading": "Get Help Now If You're Struggling",
+        "paragraphs": [
+          "If you're feeling hopeless, or having thoughts of suicide or self-harm, you don't have to wait for a GP appointment.",
+          "Call Samaritans free on 116 123. They're open 24 hours a day, every day, and you can talk about anything. You can also call NHS 111 for help finding the right support.",
+          "Call 999 or go to A&E if you've seriously harmed yourself, or you feel you might act on thoughts of ending your life."
+        ]
+      }
+    ]
+  },
+  {
     "id": "why-am-i-always-tired-men",
     "publishOn": "2026-12-10",
     "title": "Why Am I Always Tired? Common Causes in Men and When to See a GP",
