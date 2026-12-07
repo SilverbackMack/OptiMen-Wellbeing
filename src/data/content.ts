@@ -91,6 +91,279 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "testicle-pain-causes",
+    "publishOn": "2026-12-21",
+    "title": "Testicle Pain: Common Causes in Men and When It's an Emergency",
+    "metaTitle": "Testicle Pain: Common Causes and When to Go to A&E | OptiMen Wellbeing",
+    "metaDescription": "Testicle pain explained: the common causes, how to ease it, whether it's a sign of cancer, when to see a GP, and when to go straight to A&E.",
+    "summary": "Most testicle pain has a cause that's easy to treat, such as an infection or a minor injury. But sudden, severe pain can mean testicular torsion, an emergency where every hour counts. Here's what causes testicle pain, what helps, and when to get help fast.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "7 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Urological & Testicular Health Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Sudden, severe testicle pain is an emergency. Go to A&E or call 999, and don't drive yourself.",
+      "Testicular torsion, where a testicle twists and loses its blood supply, needs surgery fast. The best chance of saving the testicle is within about 6 hours.",
+      "Common causes of testicle pain include infection (epididymitis), injury, a hernia, a fluid-filled cyst and swollen veins (varicocele).",
+      "Pain on its own isn't usually a sign of testicular cancer, which more often causes a lump or swelling. Get any lump or change checked by a GP.",
+      "Don't try to work out the cause yourself. Pain that keeps coming back, or an ache that won't go away, needs a GP appointment."
+    ],
+    "protocolSteps": [
+      "If the pain is sudden or severe, comes with feeling or being sick or tummy pain, or has lasted more than an hour, go to A&E or call 999.",
+      "If you have an ache that worries you, a lump, swelling or any change in shape or feel, ask for an urgent GP appointment or contact NHS 111.",
+      "If pain comes on suddenly and then goes away, still see a GP, as twisting can come and go.",
+      "If you're diagnosed with an infection, finish the whole course of antibiotics, even when you feel better.",
+      "While you recover, try paracetamol or ibuprofen (check with a pharmacist first), a cold pack wrapped in a tea towel and supportive underwear.",
+      "Check your testicles once a month so you know what's normal for you."
+    ],
+    "references": [
+      "NHS: Testicle pain, nhs.uk/symptoms/testicle-pain (last reviewed June 2025).",
+      "NHS: Epididymitis, nhs.uk/conditions/epididymitis (last reviewed August 2024).",
+      "NHS: Testicle lumps and swellings, nhs.uk/symptoms/testicle-lumps-and-swellings (last reviewed July 2023).",
+      "NHS: Testicular cancer symptoms, nhs.uk/conditions/testicular-cancer/symptoms (last reviewed April 2024).",
+      "NHS: Kidney stones symptoms, nhs.uk/conditions/kidney-stones/symptoms (last reviewed November 2022).",
+      "NHS Essex Integrated Care Board: Testicular torsion, emergency advice (2026).",
+      "Kingston and Richmond NHS Foundation Trust: Testicular pain, patient information leaflet."
+    ],
+    "sections": [
+      {
+        "heading": "Testicle Pain: What You Need to Know First",
+        "paragraphs": [
+          "Testicle pain is something most men would rather not talk about, and plenty put off getting it checked. That's understandable. But this is one area where waiting can cost you.",
+          "The good news is that most causes of testicle pain aren't serious and are easy to treat. The bad news is that one cause, testicular torsion, is an emergency where every hour counts. This guide explains the common causes, how to ease the pain, whether it could be cancer, when to see a GP and when to go straight to A&E."
+        ]
+      },
+      {
+        "heading": "When Is Testicle Pain an Emergency?",
+        "paragraphs": [
+          "The NHS says to go to A&E immediately or call 999 if you have:"
+        ],
+        "bullets": [
+          "Sudden, severe pain in a testicle",
+          "Testicle pain along with feeling sick, being sick or pain in your tummy",
+          "Testicle pain that has lasted more than an hour, or carries on when you're resting"
+        ]
+      },
+      {
+        "heading": "What Is Testicular Torsion?",
+        "paragraphs": [
+          "Testicular torsion is when a testicle twists and its blood supply is cut off. The NHS warns it can lead to losing the testicle if it isn't treated quickly. Don't drive yourself to A&E. Ask someone to take you, or call 999.",
+          "It's most common in boys and young men aged 10 to 18, but NHS Essex points out it can happen at any age, including in adults. As well as sudden, severe pain, signs can include a swollen, red or tender scrotum, tummy pain, feeling or being sick, and a testicle sitting higher than normal. The pain can start during sport, after an injury or even while you're asleep.",
+          "Speed matters. Hospital guidance from NHS Essex says there's a high chance of saving the testicle if it's treated within 6 hours, and the risk of permanent damage rises sharply after that. Treatment is an operation to untwist the testicle and fix it in place so it can't twist again. Don't wait to see if the pain settles, and don't let embarrassment slow you down.",
+          "Sometimes a testicle twists and untwists on its own, so sharp pain comes and then goes within an hour. Kingston Hospital's urology leaflet advises seeing a GP even if the pain has gone, because it can happen again."
+        ]
+      },
+      {
+        "heading": "Common Causes of Testicle Pain",
+        "paragraphs": [
+          "The NHS lists these as the main causes of pain in the testicles:"
+        ],
+        "bullets": [
+          "Testicular torsion, a twisted testicle (an emergency)",
+          "An infection, usually epididymitis (see below)",
+          "An injury, such as a knock or kick",
+          "An inguinal hernia, where tissue pushes through a weak spot in the groin",
+          "A build-up of fluid (a cyst)",
+          "Swollen veins in the scrotum (a varicocele)"
+        ]
+      },
+      {
+        "heading": "Epididymitis: Infection and Swelling Behind the Testicle",
+        "paragraphs": [
+          "The epididymis is a coiled tube at the back of each testicle. When it becomes swollen and painful, it's called epididymitis. The pain can come on suddenly or slowly, and the scrotum may feel tender, warm and swollen. Some men also have trouble peeing or a discharge from the tip of the penis.",
+          "According to the NHS, in men under 35 it's most often caused by a sexually transmitted infection such as chlamydia or gonorrhoea. In men over 35 it's more often caused by a urine infection, which is more likely if you have an enlarged prostate.",
+          "It's usually treated with antibiotics from a GP or a sexual health clinic, and many clinics offer walk-in appointments. The NHS says you should start to feel better within a few days, but full recovery can take up to 3 months. If it's caused by an STI, recent partners may need testing too, and you shouldn't have sex until you've finished treatment."
+        ]
+      },
+      {
+        "heading": "Is Testicle Pain a Sign of Cancer?",
+        "paragraphs": [
+          "Usually not. The NHS says pain on its own isn't usually a sign of testicular cancer. Cancer more often shows up as a lump or swelling in a testicle, a testicle getting bigger, or the scrotum feeling heavy, firm or hard. An ache in the testicle or scrotum can be part of that picture.",
+          "Testicular cancer is easier to treat when it's found early, so don't sit on any lump or change. Our two-minute guide to checking your testicles shows you what to feel for."
+        ]
+      },
+      {
+        "heading": "Can a Hernia or Kidney Stone Cause Testicle Pain?",
+        "paragraphs": [
+          "Yes, both can. An inguinal hernia is on the NHS list of causes of testicle pain. It often shows as a bulge in the groin.",
+          "Pain can also travel to the testicles from somewhere else. The NHS says kidney stones can cause pain in the side of your tummy or groin, and men may feel it in their testicles. Kidney stone pain is often severe and comes and goes, and you may have a high temperature, feel sick or see blood in your pee. Get urgent advice if that sounds like you."
+        ]
+      },
+      {
+        "heading": "How to Ease Testicle Pain at Home",
+        "paragraphs": [
+          "Only try these once you've been checked and serious causes have been ruled out. The NHS is clear: don't try to self-diagnose testicle pain. For pain from epididymitis, the NHS suggests:"
+        ],
+        "bullets": [
+          "Painkillers such as paracetamol or ibuprofen. If you've ever had seizures, ask a pharmacist first, as ibuprofen doesn't mix with some antibiotics used for this infection",
+          "A cold pack, or a bag of frozen peas wrapped in a tea towel, held on the area",
+          "Underwear that supports your scrotum",
+          "Finishing the full course of any antibiotics you're given, even if you feel better"
+        ]
+      },
+      {
+        "heading": "Can Testicle Pain Go Away on Its Own?",
+        "paragraphs": [
+          "A mild ache after a knock may settle within a short time. But the NHS advice is to get medical help straight away if the pain is sudden, severe or doesn't go away. Pain that keeps coming back also needs checking, even if each episode passes quickly."
+        ]
+      },
+      {
+        "heading": "What Will the GP Do?",
+        "paragraphs": [
+          "GPs check testicles all the time, so try not to feel awkward. They'll ask about your symptoms and gently examine your testicles. They may shine a torch through the scrotum to check for fluid, test a urine sample or take a swab, and refer you for an ultrasound scan if needed.",
+          "Treatment depends on the cause. A small cyst that isn't causing problems may need nothing at all. Infections are treated with antibiotics, and some lumps, hernias or swellings may need a small operation."
+        ]
+      },
+      {
+        "heading": "When to See a GP About Testicle Pain",
+        "paragraphs": [
+          "If it isn't an emergency, the NHS says ask for an urgent GP appointment or contact NHS 111 if you have:"
+        ],
+        "bullets": [
+          "Aching or discomfort in your testicles that you're worried about",
+          "A lump in your testicles",
+          "Swollen testicles",
+          "A change in the shape or feel of your testicles",
+          "One testicle that has become bigger than the other"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "strength-training-men-over-40",
+    "publishOn": "2026-12-24",
+    "title": "Strength Training for Men Over 40: A Simple Beginner's Guide",
+    "metaTitle": "Strength Training for Men Over 40: How to Start | OptiMen Wellbeing",
+    "metaDescription": "Strength training for men over 40: how much you need, the benefits, how many sets and reps, a simple home routine, and how to start safely.",
+    "summary": "You're never too old to get stronger. The NHS advises strength exercises on at least 2 days a week, and they help protect your muscles, bones and joints as you age. Here's how much you need, a simple routine you can do at home, and how to start safely.",
+    "pillar": "fitness",
+    "pillarLabel": "Fitness",
+    "readTime": "7 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Strength & Exercise Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "The NHS advises strength exercises that work all your major muscles on at least 2 days a week, on top of 150 minutes of moderate activity like brisk walking.",
+      "Strength training helps keep your muscles and bones strong, improves balance and can ease joint pain. It slows the loss of muscle and bone that comes with age.",
+      "Research links 30 to 60 minutes a week of strength training with a lower risk of early death, heart disease and diabetes, though these studies show a link, not proof.",
+      "Aim for 8 to 12 repetitions per exercise, for 2 or 3 sets, working until one more repetition would be hard.",
+      "You don't need a gym. Bodyweight exercises and resistance bands work. Check with a GP first if you haven't exercised for a while or have a health condition."
+    ],
+    "protocolSteps": [
+      "Pick 2 non-consecutive days this week, such as Monday and Thursday, for 20 to 30 minutes of strength training.",
+      "Do 5 or 6 exercises that cover your legs, hips, back, chest, shoulders and arms.",
+      "For each exercise, do 8 to 12 slow, controlled repetitions, rest, then repeat for 2 or 3 sets.",
+      "Start easy and build up over several weeks, adding repetitions, a set or more resistance once it feels comfortable.",
+      "Keep walking, cycling or swimming for your 150 minutes of moderate activity a week.",
+      "See a GP before you start if you've been inactive for a long time or have a heart condition, high blood pressure or another health concern."
+    ],
+    "references": [
+      "NHS: Physical activity guidelines for adults aged 19 to 64, nhs.uk (last reviewed May 2024).",
+      "NHS: How to improve your strength and flexibility, nhs.uk (last reviewed July 2026).",
+      "NHS: Strength exercises, nhs.uk/live-well/exercise/strength-exercises (last reviewed February 2024).",
+      "NHS: Heart attack symptoms, nhs.uk/conditions/heart-attack/symptoms (last reviewed March 2026).",
+      "UK Chief Medical Officers: New physical activity guidelines, GOV.UK news release (September 2019).",
+      "Momma H, Kawakami R, Honda T, Sawada SS. Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. Br J Sports Med. 2022;56(13):755-763."
+    ],
+    "sections": [
+      {
+        "heading": "Strength Training for Men Over 40: Why It Matters",
+        "paragraphs": [
+          "Strength training for men over 40 isn't about building a bodybuilder's physique. It's about staying strong enough to carry the shopping, lift your kids or grandkids, play sport and keep your back and knees working for decades to come.",
+          "If you've never lifted a weight, or haven't since school, you're not too late. This guide covers how much you need, what it does for you, how many sets and reps to do, a simple routine you can start at home, and how to stay safe."
+        ]
+      },
+      {
+        "heading": "How Much Strength Training Do You Need?",
+        "paragraphs": [
+          "The NHS advises adults to do strengthening activities that work all the major muscle groups (legs, hips, back, tummy, chest, shoulders and arms) on at least 2 days a week.",
+          "That's on top of at least 150 minutes of moderate activity a week, such as brisk walking or cycling, or 75 minutes of vigorous activity like running. Strength exercises don't count towards your 150 minutes, so you need both. Two short sessions a week is a realistic place to start."
+        ]
+      },
+      {
+        "heading": "What Are the Benefits of Strength Training After 40?",
+        "paragraphs": [
+          "According to the NHS, strength exercises help keep your muscles strong, increase bone density, improve balance and can reduce joint pain. They also slow the loss of muscle and bone that comes with age. The UK's Chief Medical Officers point out that muscle mass and bone density start to decline from around age 50, which is a big reason people later struggle with everyday tasks.",
+          "There may be a longer-term payoff too. A 2022 review in the British Journal of Sports Medicine pooled 16 studies and found that people who did muscle-strengthening activities had a 10 to 17% lower risk of dying early, heart disease, cancer and type 2 diabetes. The biggest benefit was seen at around 30 to 60 minutes a week. People who did both strength training and aerobic exercise had about a 40% lower risk of dying early than those who did neither.",
+          "Be aware of the limits. These studies tracked what people said they did, rather than testing it in a trial, so they show a link, not proof that strength training caused the benefit. The authors rated the certainty of the evidence as very low for most results. Even so, it fits neatly with NHS advice."
+        ]
+      },
+      {
+        "heading": "Is It Too Late to Start Lifting Weights at 40 or 50?",
+        "paragraphs": [
+          "No. The Chief Medical Officers' message is that any activity is better than none, and more is better still. Muscles respond to training at any age.",
+          "The key is to start gradually. The NHS suggests building up over a period of weeks, rather than trying to make up for lost time in your first session. Being stiff for a day or two after a new exercise is normal. Sharp pain isn't."
+        ]
+      },
+      {
+        "heading": "How Many Sets and Reps Should a Beginner Do?",
+        "paragraphs": [
+          "The NHS gives a simple rule. Pick a weight or exercise hard enough that you need a short rest before you could repeat it. Then:"
+        ],
+        "bullets": [
+          "Do 8 to 12 repetitions (reps) of each exercise",
+          "Work until one more rep would be difficult without help",
+          "Do at least 2 sets, or 3 for more benefit, with a short rest in between",
+          "When 12 reps starts to feel easy, make it harder: add weight, use a stronger band or slow the movement down"
+        ]
+      },
+      {
+        "heading": "A Simple Beginner Routine You Can Do at Home",
+        "paragraphs": [
+          "This covers all your major muscle groups in about 20 to 30 minutes. Move slowly and with control. If an exercise is too hard, use the easier version in brackets."
+        ],
+        "bullets": [
+          "Squats: lower as if sitting into a chair, then stand back up (easier: sit down onto a chair and stand up again, using your legs, not your arms)",
+          "Press-ups: on the floor (easier: with your knees down, or pushing against a wall)",
+          "Rows: loop a resistance band round something sturdy at chest height and pull your elbows back, squeezing your shoulder blades together",
+          "Step-ups or lunges: step onto the bottom stair and back down, swapping legs",
+          "Glute bridges: lie on your back with knees bent and lift your hips off the floor",
+          "Plank: hold your body in a straight line on your forearms and toes (easier: on your knees) for 20 to 30 seconds"
+        ]
+      },
+      {
+        "heading": "Do You Need a Gym? Weights vs Resistance Bands",
+        "paragraphs": [
+          "No. The NHS counts lifting weights, working with resistance bands, bodyweight exercises like press-ups and squats, carrying heavy shopping and heavy gardening such as digging as strengthening activities.",
+          "A gym gives you more options and makes it easy to add weight over time, which suits some men. But a set of resistance bands is cheap, takes up no space and lets you train your back and shoulders at home, which bodyweight exercises alone struggle to do. Choose the option you'll actually stick with."
+        ]
+      },
+      {
+        "heading": "How to Avoid Injury",
+        "paragraphs": [
+          "Most strength training injuries come from doing too much, too soon, or lifting with poor form. A few simple habits help:"
+        ],
+        "bullets": [
+          "Warm up for 5 minutes first, with brisk walking, marching on the spot or a few easy reps",
+          "Get the movement right before you add weight",
+          "Lift and lower slowly, without jerking or swinging",
+          "Leave at least a day between sessions that work the same muscles",
+          "Build up gradually over weeks, as the NHS advises"
+        ]
+      },
+      {
+        "heading": "When to Check With a GP, and When to Stop",
+        "paragraphs": [
+          "The NHS advises speaking to your GP before you start if you haven't exercised for some time, or if you have a medical condition or concerns. That includes heart problems, high blood pressure, diabetes, or joint or back problems.",
+          "Stop and get help if something doesn't feel right. Call 999 if you get chest pain that feels tight or like squeezing, or chest pain that spreads to your arms, neck or jaw, especially if you also feel short of breath, sick or sweaty. These can be signs of a heart attack. Don't drive yourself to A&E."
+        ]
+      }
+    ],
+    "affiliateCta": {
+      "url": "https://www.amazon.co.uk/s?k=resistance+bands+set+with+handles&tag=insightdigita-21",
+      "label": "Compare resistance band sets on Amazon UK",
+      "note": "Affiliate link: as an Amazon Associate OptiMen Wellbeing earns from qualifying purchases, at no extra cost to you."
+    }
+  },
+  {
     "id": "why-do-i-pee-so-much-at-night-men",
     "publishOn": "2026-12-17",
     "title": "Why Do I Pee So Much at Night? Common Causes in Men and When to See a GP",
