@@ -91,6 +91,321 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "low-sex-drive-in-men",
+    "publishOn": "2026-12-28",
+    "title": "Low Sex Drive in Men: Common Causes and What Helps",
+    "metaTitle": "Low Sex Drive in Men: Causes and What Helps | OptiMen Wellbeing",
+    "metaDescription": "Low sex drive in men explained: the common causes, from stress and alcohol to medicines and hormones, what you can try yourself, and when to see a GP.",
+    "summary": "A low sex drive is common, and it usually has a cause you can do something about. Stress, tiredness, relationship problems, alcohol, depression, some medicines and health conditions can all play a part. Here's what causes a low libido in men, what you can try yourself and when to see a GP.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "7 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Sexual Health & Hormones Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "There's no such thing as a 'normal' sex drive. It's only a problem if it bothers you or is affecting your relationship.",
+      "Common causes include stress, tiredness, relationship problems, depression, drinking too much alcohol and erectile dysfunction.",
+      "Some medicines can lower your sex drive, including some blood pressure medicines and antidepressants. Don't stop any medicine without talking to your GP first.",
+      "Health conditions such as heart disease, diabetes and an underactive thyroid can affect your sex drive, and a GP may check your hormone levels with a blood test.",
+      "A low sex drive isn't an inevitable part of getting older. See a GP if you're worried, especially if it's happened suddenly."
+    ],
+    "protocolSteps": [
+      "Ask yourself honestly what's changed: stress, sleep, drinking, your mood, your relationship or a new medicine.",
+      "Talk to your partner about how you're feeling. It's often easier than you expect, and it takes pressure off both of you.",
+      "Keep alcohol to no more than 14 units a week, spread over several days, and stop smoking if you smoke.",
+      "Get regular exercise and work on sleep and stress, as these affect energy and desire.",
+      "Book a GP appointment if you're worried, if it came on suddenly, or if you think a medicine is the cause.",
+      "If you're feeling low or hopeless, talk to your GP, call NHS 111, or call Samaritans free on 116 123, any time."
+    ],
+    "references": [
+      "NHS: Low sex drive (loss of libido), nhs.uk/conditions/loss-of-libido (last reviewed May 2026).",
+      "nidirect (Northern Ireland government health information): Loss of libido, nidirect.gov.uk/conditions/loss-libido (updated January 2025).",
+      "Mayo Clinic Staff: Loss of sex drive: Natural with aging? Mayo Clinic expert answers (January 2024).",
+      "Nuffield Health: Causes and signs of low libido in men, Dr Asif Naseem (updated October 2026).",
+      "Relate: relationship counselling and support, relate.org.uk.",
+      "Samaritans: call free on 116 123, 24 hours a day, samaritans.org."
+    ],
+    "sections": [
+      {
+        "heading": "Low Sex Drive in Men: You're Not the Only One",
+        "paragraphs": [
+          "A low sex drive in men is far more common than most of us admit. It can creep up slowly or arrive almost overnight, and it's not the kind of thing men tend to talk about with their mates.",
+          "The good news is that a low libido usually has a cause, and many of those causes can be fixed. This guide covers what counts as a low sex drive, the common causes in men, whether it's just age or hormones, what you can try yourself and when it's worth seeing a GP."
+        ]
+      },
+      {
+        "heading": "What Counts as a Low Sex Drive?",
+        "paragraphs": [
+          "Everyone is different. Northern Ireland's official health site, nidirect, puts it simply: there's no such thing as a 'normal' libido. Some men want sex every day, others far less often, and both are fine.",
+          "What matters is change, and how you feel about it. If your interest in sex has dropped, and that bothers you or is causing problems in your relationship, it's worth looking into."
+        ]
+      },
+      {
+        "heading": "What Causes Low Sex Drive in Men?",
+        "paragraphs": [
+          "Often it's more than one thing. The NHS and nidirect list these as common causes:"
+        ],
+        "bullets": [
+          "Relationship problems, such as unresolved arguments, poor communication or trust issues",
+          "Stress, anxiety or depression",
+          "Tiredness and exhaustion",
+          "Other sexual problems, such as erectile dysfunction or problems with ejaculation",
+          "Drinking too much alcohol, or using drugs",
+          "Falling hormone levels as you get older",
+          "Long-term health conditions, including heart disease, diabetes, an underactive thyroid and cancer, or recovery from major surgery",
+          "Side effects of some medicines"
+        ]
+      },
+      {
+        "heading": "Is a Low Sex Drive Just Part of Getting Older?",
+        "paragraphs": [
+          "Partly, but not entirely. Mayo Clinic says it's natural for men to notice a gradual drop in sex drive as they age, but most men keep at least some interest in sex into their 60s and 70s.",
+          "nidirect is clear that a reduced sex drive isn't an inevitable part of ageing. Health problems become more common as we get older, and so do medicines that can affect desire, so age is often a reason to get checked rather than a reason to give up."
+        ]
+      },
+      {
+        "heading": "Can Low Testosterone Cause a Low Sex Drive?",
+        "paragraphs": [
+          "It can. Falling levels of sex hormones are one of the causes nidirect lists for men, and Mayo Clinic notes that conditions such as sleep apnoea, where your breathing stops and starts while you sleep, can lower testosterone. Treating the sleep apnoea can bring levels back up.",
+          "But low testosterone is only one possible cause, and it's not the most common one. You can't tell from symptoms alone. A GP may do a blood test to check your hormone levels and will talk you through the options if anything shows up. Our guide to low testosterone symptoms after 40 explains more."
+        ]
+      },
+      {
+        "heading": "Can Stress, Depression or Tiredness Lower Your Sex Drive?",
+        "paragraphs": [
+          "Yes, and they're among the most common causes. As nidirect puts it, stress, anxiety and exhaustion can have a major impact on your happiness, including your sex drive.",
+          "Depression is a big one. Losing interest in things you used to enjoy, sex included, is one of its classic signs. If you've also been feeling low, flat or hopeless for more than a couple of weeks, talk to your GP. The NHS says depression may be treated with talking therapy such as CBT or with antidepressants."
+        ]
+      },
+      {
+        "heading": "Medicines That Can Affect Your Sex Drive",
+        "paragraphs": [
+          "Some medicines list a lower sex drive as a side effect. nidirect names:"
+        ],
+        "bullets": [
+          "Some medicines for high blood pressure",
+          "Many antidepressants",
+          "Medicines for seizures (epilepsy)",
+          "Antipsychotic medicines",
+          "Some medicines for an enlarged prostate",
+          "Some medicines for prostate cancer"
+        ]
+      },
+      {
+        "heading": "Don't Stop a Medicine Without Advice",
+        "paragraphs": [
+          "If your sex drive dropped after starting a new medicine, don't just stop taking it. See your GP. The NHS says they may be able to change your medicine to one that suits you better."
+        ]
+      },
+      {
+        "heading": "Alcohol, Drugs and Your Sex Drive",
+        "paragraphs": [
+          "A drink can make you feel more relaxed, but drinking too much over a long period reduces your sex drive, according to nidirect. Drug use is linked to a low libido too.",
+          "The UK advice is not to regularly drink more than 14 units of alcohol a week. If you're drinking more than that, cutting back is one of the simplest things you can try."
+        ]
+      },
+      {
+        "heading": "What's the Link With Erectile Dysfunction?",
+        "paragraphs": [
+          "The NHS lists sexual problems such as erectile dysfunction as a cause of low sex drive. It makes sense: if sex has become a source of worry, it's easy to start avoiding it, and desire drops with it.",
+          "Erectile dysfunction is common and treatable, and it can be an early sign of heart problems, so it's always worth getting checked. Our guide to the causes of erectile dysfunction explains when to see a GP."
+        ]
+      },
+      {
+        "heading": "How to Increase Your Sex Drive Naturally",
+        "paragraphs": [
+          "The NHS says treating the cause should help increase your sex drive. Alongside that, these everyday steps can help:"
+        ],
+        "bullets": [
+          "Talk to your partner. Saying out loud what's going on often eases pressure on both of you",
+          "Tackle tiredness and stress where you can, by protecting your sleep and building in time to switch off",
+          "Drink less alcohol and stop smoking",
+          "Exercise regularly and, if you're carrying extra weight, work on losing some",
+          "Eat a balanced diet"
+        ]
+      },
+      {
+        "heading": "What About Libido Supplements?",
+        "paragraphs": [
+          "Be wary of pills and powders that promise to 'boost libido'. They're not a substitute for finding out what's actually going on, and they can delay you getting help for a real cause."
+        ]
+      },
+      {
+        "heading": "When to See a GP About a Low Sex Drive",
+        "paragraphs": [
+          "The NHS says see a GP if you're worried about your low sex drive, or if you think a medicine is affecting it. Mayo Clinic adds that it's especially worth talking to a doctor if the change happened suddenly. You should also see a GP if you think you might be depressed.",
+          "GPs talk about this every week, so try not to feel embarrassed. They'll ask about your health, mood, relationships, drinking and any medicines you take. They may do a blood test to check your hormone levels, look for conditions such as diabetes or heart disease, and suggest treatment for any cause they find.",
+          "If relationship problems are part of the picture, the NHS lists relationship counselling as a treatment. nidirect says a GP can refer you to a psychosexual therapist, a specialist in sexual problems, or you can see one privately. Relate also offers relationship counselling, including by phone and online."
+        ]
+      },
+      {
+        "heading": "If You're Struggling, Get Support Now",
+        "paragraphs": [
+          "A low sex drive can sometimes be the first sign that you're not OK in yourself. If you're feeling low, overwhelmed or hopeless, you don't have to wait for a GP appointment.",
+          "Call NHS 111 for urgent advice, or call Samaritans free on 116 123, 24 hours a day, 7 days a week. If you feel you might act on thoughts of harming yourself, call 999 or go to A&E."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "should-i-take-vitamin-d-in-winter",
+    "publishOn": "2026-12-31",
+    "title": "Should I Take Vitamin D in Winter? A Simple UK Guide for Men",
+    "metaTitle": "Should I Take Vitamin D in Winter? UK Advice for Men | OptiMen Wellbeing",
+    "metaDescription": "Should I take vitamin D in winter? What the NHS advises, how much to take, who needs it all year, how much is too much, and what it can and can't do.",
+    "summary": "In the UK, the NHS advises everyone to consider a daily 10 microgram vitamin D supplement in autumn and winter, because the sun is too weak to make enough. Here's why, how much to take, who should take it all year, and what vitamin D can and can't do for you.",
+    "pillar": "nutrition",
+    "pillarLabel": "Nutrition",
+    "readTime": "6 min read",
+    "publishedDate": "December 2026",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Nutrition & Supplements Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "The NHS advises everyone in the UK to consider taking 10 micrograms (400 IU) of vitamin D a day in autumn and winter.",
+      "Between October and early March, the sun is too low in the UK sky for your skin to make vitamin D.",
+      "You may need it all year if you have dark skin, rarely go outdoors, or usually cover most of your skin when you're outside.",
+      "Don't take more than 100 micrograms (4,000 IU) a day. Too much over a long time can harm your bones, kidneys and heart.",
+      "Vitamin D keeps bones and muscles healthy. Large trials haven't shown that extra vitamin D prevents heart attacks or strokes."
+    ],
+    "protocolSteps": [
+      "From October to March, take a daily supplement containing 10 micrograms (400 IU) of vitamin D.",
+      "Take it all year if you have dark skin, rarely get outdoors or usually cover most of your skin outside.",
+      "Check the label: avoid high-dose products unless a doctor has advised one, and never go over 100 micrograms (4,000 IU) a day.",
+      "Eat oily fish such as salmon, mackerel or sardines once a week, plus eggs and fortified foods.",
+      "From April to September, get short spells of sunlight on your skin, without letting it burn.",
+      "Ask a pharmacist before you start if you take several medicines, and see a GP about bone pain or muscle weakness."
+    ],
+    "references": [
+      "NHS: Vitamin D, nhs.uk/conditions/vitamins-and-minerals/vitamin-d (last reviewed August 2020).",
+      "Public Health England and NICE: Statement on vitamin D supplementation during winter, GOV.UK (published November 2020).",
+      "British Heart Foundation: Do you need to take vitamin D?, Heart Matters (updated June 2026).",
+      "Food Standards Scotland: Vitamin D, foodstandards.gov.scot."
+    ],
+    "sections": [
+      {
+        "heading": "Should I Take Vitamin D in Winter?",
+        "paragraphs": [
+          "Should I take vitamin D in winter? If you live in the UK, the short answer is yes, probably. The NHS advises that everyone should consider taking a daily supplement containing 10 micrograms of vitamin D during the autumn and winter.",
+          "It's one of the few supplements with clear official backing. This guide explains why, how much to take, who should take it all year round, how much is too much, and what vitamin D can and can't do for you."
+        ]
+      },
+      {
+        "heading": "Why Can't You Get Enough Vitamin D From the Sun in Winter?",
+        "paragraphs": [
+          "Your body makes most of its vitamin D when sunlight hits your skin. From about late March or early April to the end of September, the NHS says most people can make all the vitamin D they need this way.",
+          "Winter is different. Public Health England and NICE explain that between October and early March we can't make vitamin D from sunlight in the UK, because the sun is too low in the sky. It doesn't matter how long you spend outside."
+        ]
+      },
+      {
+        "heading": "What Does Vitamin D Do?",
+        "paragraphs": [
+          "According to the NHS, vitamin D helps control the amount of calcium and phosphate in your body. You need both to keep your bones, teeth and muscles healthy.",
+          "Too little vitamin D can cause a condition in adults called osteomalacia, where the bones become soft. Public Health England and NICE say a lack of vitamin D can cause bone pain and muscle weakness in adults. The British Heart Foundation (BHF) adds that people who are low may feel more tired and pick up infections more often."
+        ]
+      },
+      {
+        "heading": "How Much Vitamin D Should a Man Take?",
+        "paragraphs": [
+          "The NHS says adults need 10 micrograms (mcg) of vitamin D a day. You'll often see this written as 400 IU (international units) on the label. They're the same amount.",
+          "If you can't find a 10 microgram product, Public Health England and NICE say products containing up to 25 micrograms (1,000 IU) a day are suitable for everyone. You don't need a megadose. A simple, cheap, single vitamin D supplement does the job."
+        ]
+      },
+      {
+        "heading": "Who Should Take Vitamin D All Year Round?",
+        "paragraphs": [
+          "Some people don't get enough sunlight even in summer. The NHS advises these groups to consider taking 10 micrograms a day all year:"
+        ],
+        "bullets": [
+          "People who aren't often outdoors, for example if they're frail, housebound or work long indoor hours with little time outside",
+          "People living in an institution such as a care home",
+          "People who usually wear clothes that cover most of their skin when outdoors",
+          "People with dark skin, such as those from African, African-Caribbean or south Asian backgrounds"
+        ]
+      },
+      {
+        "heading": "Should Men Over 65 Take Vitamin D All Year?",
+        "paragraphs": [
+          "The BHF also lists adults over 65 among those who may be advised to take it all year. If any of these apply to you, it's worth taking a supplement from January to December."
+        ]
+      },
+      {
+        "heading": "Can You Get Enough Vitamin D From Food?",
+        "paragraphs": [
+          "Only a few foods contain much vitamin D. The best sources, according to the NHS, are:"
+        ],
+        "bullets": [
+          "Oily fish, such as salmon, sardines, trout, herring and mackerel",
+          "Red meat and liver",
+          "Egg yolks",
+          "Fortified foods, such as some breakfast cereals and fat spreads"
+        ]
+      },
+      {
+        "heading": "Why Food Alone Isn't Enough in Winter",
+        "paragraphs": [
+          "In the UK, cows' milk generally isn't a good source, because it isn't fortified. The BHF says that even a well-balanced diet is unlikely to give you enough vitamin D in winter. Food helps, but it's not a replacement for the supplement."
+        ]
+      },
+      {
+        "heading": "Can You Take Too Much Vitamin D?",
+        "paragraphs": [
+          "Yes. The NHS says adults shouldn't take more than 100 micrograms (4,000 IU) of vitamin D a day, as it could be harmful. Taking too much over a long time can cause too much calcium to build up in the body, called hypercalcaemia. This can weaken your bones and damage your kidneys and heart.",
+          "Some products sold online contain far more than the daily 10 micrograms. The BHF advises only taking high doses under a healthcare professional's supervision. And you can't overdose on vitamin D from the sun, according to the NHS, so summer sunshine isn't a worry here."
+        ]
+      },
+      {
+        "heading": "Is Vitamin D a Cure-All? What the Evidence Says",
+        "paragraphs": [
+          "You'll see plenty of big claims about vitamin D online. The evidence is more modest. Here's where it stands:"
+        ],
+        "bullets": [
+          "Bones and muscles: this is what vitamin D is proven to do, and why the NHS recommends it",
+          "Heart health: people with low vitamin D tend to have worse heart health, but the BHF says large trials don't show a consistent fall in heart attacks, strokes or deaths from heart disease with supplements",
+          "COVID-19: the NHS says there isn't enough evidence to support taking vitamin D just to prevent or treat COVID-19",
+          "Higher doses: the BHF says the strongest evidence supports a daily 10 microgram supplement in winter, rather than high doses to protect your heart"
+        ]
+      },
+      {
+        "heading": "The Bottom Line on Vitamin D",
+        "paragraphs": [
+          "In other words, take vitamin D to avoid being low, not because you expect it to transform your health."
+        ]
+      },
+      {
+        "heading": "Vitamin D2 or D3: Which Is Better?",
+        "paragraphs": [
+          "The BHF says supplements containing vitamin D3 (cholecalciferol) are the most effective at raising vitamin D levels in the blood. D3 is often made from lanolin, a substance from sheep's wool, so if you're vegan look for a product labelled vegan or made from lichen. Vitamin D2 is a plant-based alternative."
+        ]
+      },
+      {
+        "heading": "Do You Need a Blood Test First?",
+        "paragraphs": [
+          "Not for the standard dose. The NHS advice to take 10 micrograms in winter applies to everyone, so you don't need to know your level first.",
+          "A GP may test your vitamin D if you have symptoms such as bone pain or muscle weakness. The BHF explains that the test measures a form of vitamin D called 25-OHD. More than 50 nmol/L is enough for most people, while below 25 nmol/L puts you at risk of soft bones and weak muscles."
+        ]
+      },
+      {
+        "heading": "When to See a GP or Pharmacist",
+        "paragraphs": [
+          "Vitamin D at the recommended dose is safe for most men. The BHF says it's safe to take alongside heart and blood pressure medicines, including statins, but ask your GP or a pharmacist first if you take several medicines or have a heart condition.",
+          "See a GP if you have ongoing bone pain, aching muscles or muscle weakness, or if you've been taking high-dose vitamin D for a long time and feel unwell. If a doctor has prescribed a higher dose to treat a deficiency, follow their advice rather than the general guidance here."
+        ]
+      }
+    ],
+    "affiliateCta": {
+      "url": "https://www.amazon.co.uk/s?k=vitamin+d3+10+micrograms+400+iu&tag=insightdigita-21",
+      "label": "Compare 10 microgram (400 IU) vitamin D3 supplements on Amazon UK",
+      "note": "Affiliate link: as an Amazon Associate OptiMen Wellbeing earns from qualifying purchases, at no extra cost to you."
+    }
+  },
+  {
     "id": "testicle-pain-causes",
     "publishOn": "2026-12-21",
     "title": "Testicle Pain: Common Causes in Men and When It's an Emergency",
