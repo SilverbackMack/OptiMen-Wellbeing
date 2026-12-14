@@ -116,7 +116,7 @@ export const ALL_ARTICLES: Article[] = [
     "protocolSteps": [
       "Ask yourself honestly what's changed: stress, sleep, drinking, your mood, your relationship or a new medicine.",
       "Talk to your partner about how you're feeling. It's often easier than you expect, and it takes pressure off both of you.",
-      "Keep alcohol to no more than 14 units a week, spread over several days, and stop smoking if you smoke.",
+      "Keep alcohol to no more than 14 units a week, and stop smoking if you smoke.",
       "Get regular exercise and work on sleep and stress, as these affect energy and desire.",
       "Book a GP appointment if you're worried, if it came on suddenly, or if you think a medicine is the cause.",
       "If you're feeling low or hopeless, talk to your GP, call NHS 111, or call Samaritans free on 116 123, any time."
@@ -178,7 +178,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "Can Stress, Depression or Tiredness Lower Your Sex Drive?",
         "paragraphs": [
           "Yes, and they're among the most common causes. As nidirect puts it, stress, anxiety and exhaustion can have a major impact on your happiness, including your sex drive.",
-          "Depression is a big one. Losing interest in things you used to enjoy, sex included, is one of its classic signs. If you've also been feeling low, flat or hopeless for more than a couple of weeks, talk to your GP. The NHS says depression may be treated with talking therapy such as CBT or with antidepressants."
+          "Depression is a big one. Losing interest in things you used to enjoy, sex included, is one of its classic signs. If you've also been feeling low, flat or hopeless, talk to your GP. The NHS says depression may be treated with talking therapy such as CBT or with antidepressants."
         ]
       },
       {
@@ -212,7 +212,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "What's the Link With Erectile Dysfunction?",
         "paragraphs": [
           "The NHS lists sexual problems such as erectile dysfunction as a cause of low sex drive. It makes sense: if sex has become a source of worry, it's easy to start avoiding it, and desire drops with it.",
-          "Erectile dysfunction is common and treatable, and it can be an early sign of heart problems, so it's always worth getting checked. Our guide to the causes of erectile dysfunction explains when to see a GP."
+          "Erectile dysfunction is common and often treatable, so it's always worth getting checked. Our guide to the causes of erectile dysfunction explains when to see a GP."
         ]
       },
       {
@@ -238,7 +238,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "When to See a GP About a Low Sex Drive",
         "paragraphs": [
           "The NHS says see a GP if you're worried about your low sex drive, or if you think a medicine is affecting it. Mayo Clinic adds that it's especially worth talking to a doctor if the change happened suddenly. You should also see a GP if you think you might be depressed.",
-          "GPs talk about this every week, so try not to feel embarrassed. They'll ask about your health, mood, relationships, drinking and any medicines you take. They may do a blood test to check your hormone levels, look for conditions such as diabetes or heart disease, and suggest treatment for any cause they find.",
+          "GPs are used to talking about sex and relationships, so try not to feel embarrassed. They'll ask about your health, mood, relationships, drinking and any medicines you take. They may do a blood test to check your hormone levels, look for conditions such as diabetes or heart disease, and suggest treatment for any cause they find.",
           "If relationship problems are part of the picture, the NHS lists relationship counselling as a treatment. nidirect says a GP can refer you to a psychosexual therapist, a specialist in sexual problems, or you can see one privately. Relate also offers relationship counselling, including by phone and online."
         ]
       },
@@ -278,7 +278,7 @@ export const ALL_ARTICLES: Article[] = [
       "From October to March, take a daily supplement containing 10 micrograms (400 IU) of vitamin D.",
       "Take it all year if you have dark skin, rarely get outdoors or usually cover most of your skin outside.",
       "Check the label: avoid high-dose products unless a doctor has advised one, and never go over 100 micrograms (4,000 IU) a day.",
-      "Eat oily fish such as salmon, mackerel or sardines once a week, plus eggs and fortified foods.",
+      "Include vitamin D-rich foods such as oily fish (salmon, mackerel, sardines), eggs and fortified cereals.",
       "From April to September, get short spells of sunlight on your skin, without letting it burn.",
       "Ask a pharmacist before you start if you take several medicines, and see a GP about bone pain or muscle weakness."
     ],
@@ -323,7 +323,7 @@ export const ALL_ARTICLES: Article[] = [
           "Some people don't get enough sunlight even in summer. The NHS advises these groups to consider taking 10 micrograms a day all year:"
         ],
         "bullets": [
-          "People who aren't often outdoors, for example if they're frail, housebound or work long indoor hours with little time outside",
+          "People who aren't often outdoors, for example if they're frail or housebound",
           "People living in an institution such as a care home",
           "People who usually wear clothes that cover most of their skin when outdoors",
           "People with dark skin, such as those from African, African-Caribbean or south Asian backgrounds"
@@ -388,7 +388,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "Do You Need a Blood Test First?",
         "paragraphs": [
           "Not for the standard dose. The NHS advice to take 10 micrograms in winter applies to everyone, so you don't need to know your level first.",
-          "A GP may test your vitamin D if you have symptoms such as bone pain or muscle weakness. The BHF explains that the test measures a form of vitamin D called 25-OHD. More than 50 nmol/L is enough for most people, while below 25 nmol/L puts you at risk of soft bones and weak muscles."
+          "If you have symptoms such as bone pain or muscle weakness, a GP can decide whether you need a blood test. The BHF explains that the test measures a form of vitamin D called 25-OHD. More than 50 nmol/L is enough for most people, while below 25 nmol/L puts you at risk of soft bones and weak muscles."
         ]
       },
       {
