@@ -350,7 +350,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         "heading": "Why Food Alone Isn't Enough in Winter",
         "paragraphs": [
-          "In the UK, cows' milk generally isn't a good source, because it isn't fortified. The BHF says that even a well-balanced diet is unlikely to give you enough vitamin D in winter. Food helps, but it's not a replacement for the supplement."
+          "The NHS adds that in the UK, cows' milk generally isn't a good source. The BHF says that even a well-balanced diet is unlikely to give you enough vitamin D in winter. Food helps, but it's not a replacement for the supplement."
         ]
       },
       {
