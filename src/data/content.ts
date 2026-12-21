@@ -91,6 +91,258 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "prostate-cancer-symptoms",
+    "publishOn": "2027-01-07",
+    "title": "Prostate Cancer Symptoms: Early Signs, Who's at Risk and When to See a GP",
+    "metaTitle": "Prostate Cancer Symptoms: Early Signs and When to See a GP | OptiMen Wellbeing",
+    "metaDescription": "Prostate cancer symptoms explained: why early cancer often has none, the peeing changes to watch, who's at higher risk and when to see a GP.",
+    "summary": "Prostate cancer often has no symptoms at first, so knowing your risk matters as much as knowing the signs. Here are the symptoms the NHS lists, why peeing problems are more often an enlarged prostate, who is at higher risk and when to see a GP.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "7 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Prostate & Urology Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Prostate cancer often has no symptoms at first, so don't wait for symptoms before thinking about your risk.",
+      "Symptoms can include changes when you pee, blood in your pee or semen, erection problems, and lower back pain or weight loss you can't explain.",
+      "Peeing problems are much more often caused by an enlarged prostate, which isn't cancer. They still need checking.",
+      "About 1 in 8 men in the UK will be diagnosed with prostate cancer. The risk is higher if you're over 50, Black, or your dad or brother has had it.",
+      "See a GP if you have symptoms or are worried about your risk. Blood in your pee needs an urgent GP appointment or a call to NHS 111."
+    ],
+    "protocolSteps": [
+      "Know your risk: age over 50, being Black, or a dad or brother with prostate cancer all raise it.",
+      "Notice any change in how you pee, and keep a note of what's changed and when.",
+      "Book a GP appointment if you have symptoms, or if you're over 50 (or over 45 and at higher risk) and want to talk about a PSA test.",
+      "If you see blood in your pee, even a small amount, ask for an urgent GP appointment or contact NHS 111.",
+      "Don't let embarrassment stop you. Early prostate cancer can often be cured."
+    ],
+    "references": [
+      "NHS: Symptoms of prostate cancer, nhs.uk/conditions/prostate-cancer/symptoms (page last reviewed 31 July 2025).",
+      "NHS: Prostate cancer, nhs.uk/conditions/prostate-cancer.",
+      "NHS: Blood in urine, nhs.uk/symptoms/blood-in-urine (page last reviewed 25 September 2026).",
+      "Cancer Research UK: Symptoms of prostate cancer, cancerresearchuk.org (last reviewed 22 May 2025).",
+      "Cancer Research UK: Symptoms of metastatic prostate cancer (last reviewed 21 July 2025).",
+      "Cancer Research UK: Spinal cord compression (last reviewed 24 January 2024).",
+      "Prostate Cancer UK: Are you at risk? prostatecanceruk.org (updated December 2024).",
+      "Prostate Cancer UK: Black men and prostate cancer, prostatecanceruk.org (updated April 2026)."
+    ],
+    "sections": [
+      {
+        "heading": "Prostate Cancer Symptoms: The Short Answer",
+        "paragraphs": [
+          "Prostate cancer symptoms are easy to miss, because the NHS says prostate cancer often has no symptoms at first. Cancer Research UK agrees: it does not usually cause symptoms in the early stages.",
+          "That's why this guide covers two things. First, the symptoms to look out for. Second, who is at higher risk, because knowing your risk is often what gets a man to the GP before any symptoms start."
+        ]
+      },
+      {
+        "heading": "What Are the Symptoms of Prostate Cancer?",
+        "paragraphs": [
+          "The NHS lists these changes when you pee:"
+        ],
+        "bullets": [
+          "Finding it hard to start peeing, or straining to pee",
+          "A weak flow of urine",
+          "'Stop start' peeing",
+          "Needing to pee urgently or often, or both",
+          "Feeling like you still need to pee when you've just finished",
+          "Peeing during the night"
+        ]
+      },
+      {
+        "heading": "Other Signs to Know About",
+        "paragraphs": [
+          "The NHS also lists being unable to get or keep an erection, and blood in your pee or blood in your semen.",
+          "Lower back pain and losing weight without trying can be symptoms of advanced prostate cancer, the NHS says. Cancer Research UK adds that when prostate cancer has spread, it can cause bone pain, tiredness and feeling generally unwell. Bone pain from cancer is usually there most of the time and can wake you at night.",
+          "All of these symptoms can have other causes. The point isn't to panic. It's to get them checked."
+        ]
+      },
+      {
+        "heading": "Is It Cancer or an Enlarged Prostate?",
+        "paragraphs": [
+          "Most men with peeing problems don't have cancer. Cancer Research UK says prostate cancer rarely causes urinary symptoms, and these symptoms are much more likely to be caused by a non-cancerous condition.",
+          "The usual culprit is an enlarged prostate. The NHS calls it a very common non-cancerous condition caused by the prostate getting larger as you get older. It can still affect your sleep and your day, and it can be treated, so it's worth seeing a GP either way. Our guides to an enlarged prostate and to peeing at night explain more.",
+          "You can't tell the difference yourself, and there's no reliable way to check your own prostate at home. A GP can."
+        ]
+      },
+      {
+        "heading": "Who Is at Higher Risk of Prostate Cancer?",
+        "paragraphs": [
+          "Prostate Cancer UK says about 1 in 8 men in the UK will be diagnosed with prostate cancer in their lifetime. It names three main risk factors:"
+        ],
+        "bullets": [
+          "Getting older: it mainly affects men aged 50 or over, and the most common age to be diagnosed is 70 to 74",
+          "Being Black: about 1 in 4 Black men will get prostate cancer, double the risk of other men",
+          "Family history: your risk is higher if your dad or brother has had prostate cancer"
+        ]
+      },
+      {
+        "heading": "What Age Should You Start Thinking About It?",
+        "paragraphs": [
+          "Prostate Cancer UK says that if you're Black or have a family history of prostate cancer, your risk is higher from the age of 45. It recommends that Black men speak to a GP about their risk and the PSA blood test from 45.",
+          "The NHS says you should also see a GP if you're over 40 and genetic tests have shown you have a faulty version of a gene called BRCA2.",
+          "There's no routine prostate screening for most men in the UK, so you won't be invited for a check. You have to raise it yourself. Our guide to the PSA test explains who can have one and the pros and cons."
+        ]
+      },
+      {
+        "heading": "When to See a GP",
+        "paragraphs": [
+          "The NHS says see a GP if you're having trouble peeing or have other symptoms of prostate cancer, or if you're worried about your risk. It's also important to be checked if your symptoms change, get worse or don't feel normal.",
+          "Blood in your pee is more urgent. The NHS says ask for an urgent GP appointment or get help from NHS 111 if you have, or think you may have, blood in your pee. Get it checked even if there's only a small amount or you're not sure it's blood."
+        ]
+      },
+      {
+        "heading": "Urgent Warning Signs",
+        "paragraphs": [
+          "Cancer Research UK explains that cancer which has spread to the spine can press on the spinal cord. This is called spinal cord compression, and it's an emergency. Its signs include back pain that gets worse or won't go away, weakness in your legs, numbness or pins and needles, and not being able to wee or poo or control your bladder or bowel.",
+          "If you have been diagnosed with prostate cancer and get any of these, contact your hospital team straight away. If you can't get through, contact your GP or go to A&E. If you haven't been diagnosed but notice these signs, don't wait for a routine appointment: get medical help the same day from your GP, NHS 111 or A&E."
+        ]
+      },
+      {
+        "heading": "What Happens at the GP?",
+        "paragraphs": [
+          "The NHS says a GP may suggest a PSA blood test and a rectal examination, where a doctor or nurse gently puts one finger inside your bottom to feel your prostate. A GP may also ask about your family history of prostate, breast, ovarian or pancreatic cancer.",
+          "A PSA test can't tell you if you have prostate cancer, but it can show if something is affecting your prostate. Results usually take 1 to 2 weeks. If the GP thinks you could have cancer, or your PSA result is higher than normal, you may get an urgent referral to a specialist. That doesn't mean you definitely have cancer.",
+          "The NHS says prostate cancer can often be cured if it's diagnosed early. That's the best reason of all not to put it off."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "does-alcohol-affect-sleep",
+    "publishOn": "2027-01-04",
+    "title": "Does Alcohol Affect Sleep? What a Nightcap Really Does to Your Night",
+    "metaTitle": "Does Alcohol Affect Sleep? What a Nightcap Really Does | OptiMen Wellbeing",
+    "metaDescription": "Does alcohol affect sleep? Why a drink helps you nod off but wrecks the second half of the night, when to stop drinking before bed and when to see a GP.",
+    "summary": "A drink can help you drop off, but it makes the rest of the night worse. Here's what alcohol does to your sleep, why you wake at 3am after a few pints, how long before bed to stop, and what happens to your sleep when you cut down.",
+    "pillar": "sleep",
+    "pillarLabel": "Sleep",
+    "readTime": "7 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Sleep & Recovery Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Alcohol can help you fall asleep faster, but it lowers the quality of your sleep through the night.",
+      "It cuts the time you spend in REM sleep, causes short awakenings you won't remember, makes you need the toilet and can make snoring and sleep apnoea worse.",
+      "The NHS advises not drinking alcohol, tea or coffee for at least 6 hours before bed.",
+      "Using alcohol to get to sleep can make insomnia worse over time.",
+      "If you drink every day and get shaky or anxious without a drink, get medical advice before you stop. Stopping suddenly can be dangerous."
+    ],
+    "protocolSteps": [
+      "Keep to the UK guideline: no more than 14 units a week, spread over 3 or more days, with several drink-free days.",
+      "Have your last drink at least 6 hours before bed, and alternate alcoholic drinks with water.",
+      "Don't use alcohol as a sleeping aid. Wind down for an hour before bed instead.",
+      "Keep regular sleep and wake times, and keep your bedroom dark and quiet.",
+      "Try a few drink-free nights and notice how you feel the next day.",
+      "See a GP if your sleep hasn't improved after changing your habits, or if you're worried about how much you drink."
+    ],
+    "references": [
+      "NHS: Insomnia, nhs.uk/conditions/insomnia (page last reviewed 19 March 2024).",
+      "NHS: The risks of drinking too much, nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much (page last reviewed 10 September 2026).",
+      "NHS Better Health: Drink less, nhs.uk/better-health/drink-less.",
+      "Drinkaware: Alcohol and sleep, drinkaware.co.uk (last reviewed 19 February 2026).",
+      "The Sleep Charity: Alcohol and sleep, thesleepcharity.org.uk.",
+      "With You: How alcohol affects your sleep, wearewithyou.org.uk.",
+      "Bupa UK: How does alcohol affect your sleep? (reviewed July 2024).",
+      "Drinkline: free national alcohol helpline, 0300 123 1110."
+    ],
+    "sections": [
+      {
+        "heading": "Does Alcohol Affect Sleep? Yes, Even a Couple of Drinks",
+        "paragraphs": [
+          "Does alcohol affect sleep? It does, and usually not in the way men expect. Plenty of us use a pint or a glass of wine to switch off at the end of the day, and it can feel like it helps.",
+          "Drinkaware says alcohol may help some people get to sleep at first, but this is outweighed by the harm it does to sleep quality through the night. And it says even a couple of drinks will have an effect. If you're trying Dry January or just cutting down, here's what's really going on."
+        ]
+      },
+      {
+        "heading": "Does Alcohol Help You Sleep?",
+        "paragraphs": [
+          "It helps you fall asleep, not stay asleep. With You, the UK drug and alcohol charity, says alcohol can make you fall asleep more quickly, but even a couple of drinks affects the quality of your sleep.",
+          "The Sleep Charity says that while alcohol may make you feel sleepy at first, it often disrupts your sleep later in the night. Bupa adds that heavy drinking can even make it take longer to fall asleep, and make you wake more often."
+        ]
+      },
+      {
+        "heading": "What Alcohol Does to Your Sleep",
+        "paragraphs": [
+          "UK health charities describe several effects:"
+        ],
+        "bullets": [
+          "Less REM sleep: Drinkaware says you spend less time in REM sleep, the dreaming stage that leaves you feeling refreshed",
+          "More broken sleep: The Sleep Charity says alcohol causes many short awakenings later in the night that you won't remember",
+          "More trips to the toilet: alcohol makes your body lose extra fluid, so you're more likely to wake needing a wee",
+          "Snoring and sleep apnoea: alcohol relaxes your throat muscles, which can make snoring and sleep apnoea worse",
+          "Dehydration: losing extra fluid can leave you dehydrated, which adds to how rough you feel the next day"
+        ]
+      },
+      {
+        "heading": "Why You Wake at 3am After Drinking",
+        "paragraphs": [
+          "The pattern is common: you crash out quickly, then wake in the early hours and can't get back off. That fits what The Sleep Charity describes, with alcohol disturbing sleep in the later part of the night. A full bladder and a dry mouth don't help.",
+          "If you wake at 3am a lot, drinking isn't the only possible reason. Our guide to why you wake at 3am covers the other common causes."
+        ]
+      },
+      {
+        "heading": "How Long Before Bed Should You Stop Drinking?",
+        "paragraphs": [
+          "The NHS advice for better sleep is not to drink alcohol, tea or coffee, or smoke, for at least 6 hours before going to bed. With You says alcohol has the most impact on your sleep in the six hours or so before bed.",
+          "Your body takes roughly an hour to process one unit, according to Drinkaware and With You, so a heavy evening takes much longer to clear. In practice, an early drink with dinner is much kinder to your sleep than a nightcap."
+        ]
+      },
+      {
+        "heading": "Does Drinking Make Insomnia Worse?",
+        "paragraphs": [
+          "It can. The NHS lists alcohol, caffeine and nicotine among the most common causes of insomnia. Bupa says studies suggest alcohol may make insomnia worse over time, and describes a cycle that's easy to fall into: drink to get to sleep, sleep badly, lean on coffee the next day, then drink again to wind down.",
+          "The Sleep Charity also warns against swapping alcohol for sleeping tablets, many of which can be habit-forming."
+        ]
+      },
+      {
+        "heading": "Will Cutting Down Improve My Sleep?",
+        "paragraphs": [
+          "With You says one of the best ways to improve your sleep is to drink less, especially in the hours before bed. You don't have to go teetotal: the NHS says setting a few drink-free days a week, or swapping to lower-strength drinks, are great steps in the right direction.",
+          "The UK guideline for men and women is no more than 14 units a week on a regular basis, spread over 3 or more days, with several drink-free days each week. The NHS is clear there's no completely safe level of drinking.",
+          "Drinkaware notes that short-term insomnia is a common side effect of alcohol withdrawal, so your sleep may feel worse for a few nights before it gets better."
+        ]
+      },
+      {
+        "heading": "A Warning if You Drink Every Day",
+        "paragraphs": [
+          "If you get shaking, sweating or anxiety until you have your first drink of the day, the NHS says get medical advice before you stop drinking. Stopping too quickly without proper help can be dangerous. Speak to your GP, or call Drinkline free on 0300 123 1110."
+        ]
+      },
+      {
+        "heading": "Better Sleep Habits That Help",
+        "paragraphs": [
+          "Alongside drinking less, the NHS recommends:"
+        ],
+        "bullets": [
+          "Going to bed only when you're sleepy, and getting up at the same time every day",
+          "Relaxing for at least an hour before bed",
+          "Keeping your bedroom dark and quiet: blackout curtains or an eye mask can help",
+          "Exercising regularly during the day, but not in the 4 hours before bed",
+          "Avoiding screens right before bed, big late meals and daytime naps"
+        ]
+      },
+      {
+        "heading": "When to See a GP",
+        "paragraphs": [
+          "The NHS says see a GP if changing your sleeping habits hasn't helped, you've had trouble sleeping for months, or your insomnia is affecting your daily life in a way that makes it hard to cope. A GP may offer cognitive behavioural therapy (CBT) for insomnia. GPs now rarely prescribe sleeping pills.",
+          "See a GP too if you're worried about how much you drink. If drinking or poor sleep is leaving you low or struggling, call NHS 111, or call Samaritans free on 116 123, any time of day or night."
+        ]
+      }
+    ],
+    "affiliateCta": {
+      "url": "https://www.amazon.co.uk/s?k=blackout+sleep+mask&tag=insightdigita-21",
+      "label": "Compare blackout sleep masks on Amazon UK",
+      "note": "Affiliate link: as an Amazon Associate OptiMen Wellbeing earns from qualifying purchases, at no extra cost to you."
+    }
+  },
+  {
     "id": "low-sex-drive-in-men",
     "publishOn": "2026-12-28",
     "title": "Low Sex Drive in Men: Common Causes and What Helps",
