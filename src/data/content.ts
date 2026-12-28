@@ -163,7 +163,7 @@ export const ALL_ARTICLES: Article[] = [
         "heading": "How Anxiety Changes What You Do",
         "paragraphs": [
           "Anxiety also shows up in behaviour. The NHS lists not being able to enjoy your free time, finding it hard to look after yourself, struggling with relationships, avoiding places or situations that make you anxious, and checking things over and over.",
-          "It's easy to explain these away as stress, being busy or just how you are. It's also easy to reach for a drink to take the edge off. The NHS advises against using alcohol, cigarettes, gambling or drugs to relieve anxiety, because they tend to make it worse in the long run."
+          "It's easy to explain these away as stress, being busy or just how you are. It's also easy to reach for a drink to take the edge off. The NHS advises against using alcohol, cigarettes, gambling or drugs to relieve anxiety."
         ]
       },
       {
@@ -206,7 +206,7 @@ export const ALL_ARTICLES: Article[] = [
       {
         "heading": "Treatment for Anxiety: Talking Therapies and Medicine",
         "paragraphs": [
-          "If self-help isn't enough, treatment works. The NHS says a GP will usually suggest talking therapies before medicine. The most common is cognitive behavioural therapy (CBT), which helps you change the thoughts and habits that keep anxiety going. It can be one-to-one, in a group, by phone or video, or as an online course.",
+          "If self-help isn't enough, there's effective treatment. The NHS says a GP will usually suggest talking therapies before medicine. The most common is cognitive behavioural therapy (CBT), which helps you change the thoughts and habits that keep anxiety going. It can be one-to-one, in a group, by phone or video, or as an online course.",
           "You don't have to wait for a GP. In England, if you're 18 or over (or 16 or over in some areas) and registered with a GP, you can refer yourself directly to an NHS talking therapies service. Search 'NHS talking therapies' on the NHS website to find your local service.",
           "Medicine is also an option for some men. For GAD, the NHS names a type of antidepressant called an SSRI. Any medicine is something to discuss with your GP, who can explain the benefits and side effects."
         ]
