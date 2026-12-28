@@ -91,6 +91,279 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "anxiety-symptoms-in-men",
+    "publishOn": "2027-01-14",
+    "title": "Anxiety Symptoms in Men: The Signs to Look Out For and What Helps",
+    "metaTitle": "Anxiety Symptoms in Men: Signs, Panic Attacks and What Helps | OptiMen Wellbeing",
+    "metaDescription": "Anxiety symptoms in men explained: the physical and mental signs, what a panic attack feels like, what helps and how to get free NHS support.",
+    "summary": "Anxiety often shows up in your body before you'd call it worry: a racing heart, a churning stomach, broken sleep. Here are the signs the NHS lists, what a panic attack feels like, what helps, and how to get free talking therapy without waiting for a GP.",
+    "pillar": "mindset",
+    "pillarLabel": "Mindset",
+    "readTime": "7 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Mental Health & Resilience Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Anxiety affects your body as well as your mind: a fast or pounding heartbeat, dizziness, stomach problems, sweating and poor sleep are all common.",
+      "Feeling anxious sometimes is normal. It's more likely to be an anxiety disorder if you feel anxious most of the time and it affects your everyday life.",
+      "Panic attacks are frightening but not dangerous, and usually last 5 to 20 minutes.",
+      "In England, if you're 18 or over (16 in some areas), you can refer yourself to NHS talking therapies without seeing a GP.",
+      "If you're struggling to cope, call NHS 111 or Samaritans free on 116 123, any time. In an emergency, call 999."
+    ],
+    "protocolSteps": [
+      "Notice the pattern: jot down when you feel anxious, what was happening and what you felt in your body.",
+      "Try a calming breathing exercise when anxiety rises, and set aside a short 'worry time' each day.",
+      "Cut back on coffee, energy drinks and alcohol, and don't use drink or gambling to take the edge off.",
+      "Move every day and protect your sleep.",
+      "If anxiety is affecting your daily life, refer yourself to NHS talking therapies or see a GP.",
+      "If you feel unable to cope or keep yourself safe, call NHS 111 or Samaritans on 116 123 now, or 999 in an emergency."
+    ],
+    "references": [
+      "NHS: Get help with anxiety, fear or panic, nhs.uk/mental-health (page last reviewed 13 July 2026).",
+      "NHS: Generalised anxiety disorder (GAD) in adults, nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad (page last reviewed 22 October 2024).",
+      "NHS: Panic disorder, nhs.uk/mental-health/conditions/panic-disorder (page last reviewed 22 August 2023).",
+      "NHS Every Mind Matters: Managing anxiety, nhs.uk/every-mind-matters.",
+      "NHS: Talking therapies, nhs.uk (page last reviewed 5 November 2025).",
+      "Mind: Symptoms of anxiety, mind.org.uk (published March 2026).",
+      "Samaritans: call 116 123, free, 24 hours a day."
+    ],
+    "sections": [
+      {
+        "heading": "Anxiety Symptoms in Men: The Short Answer",
+        "paragraphs": [
+          "Anxiety symptoms in men aren't always what you'd expect. Plenty of men don't think of themselves as anxious. They just notice their heart pounding, their stomach in knots, or that they're wide awake at 3am going over the same problem.",
+          "Anxiety is a feeling of unease, worry or fear. Everyone gets it sometimes, before a big meeting or a hospital appointment. It becomes a problem when it's there most of the time, feels hard to control, and starts getting in the way of work, relationships or sleep. Here's how to spot the signs, and what actually helps."
+        ]
+      },
+      {
+        "heading": "What Are the Physical Symptoms of Anxiety?",
+        "paragraphs": [
+          "Anxiety is as much a body thing as a mind thing. The NHS lists physical symptoms including:"
+        ],
+        "bullets": [
+          "A faster, irregular or more noticeable heartbeat",
+          "Feeling light-headed and dizzy",
+          "Headaches and chest pains",
+          "Loss of appetite, indigestion, stomach cramps, bloating or feeling sick",
+          "Constipation or diarrhoea",
+          "Sweating, feeling hot, shaking and breathlessness"
+        ]
+      },
+      {
+        "heading": "How Anxiety Affects Your Mind",
+        "paragraphs": [
+          "The NHS says anxiety can leave you feeling tense or nervous and unable to relax, worrying about the past or the future, struggling to concentrate or sleep, and fearing the worst will happen.",
+          "Mind, the mental health charity, adds a few that men often don't connect with anxiety: grinding your teeth at night, needing the toilet more or less often, changes in your sex drive, and wanting lots of reassurance."
+        ]
+      },
+      {
+        "heading": "How Anxiety Changes What You Do",
+        "paragraphs": [
+          "Anxiety also shows up in behaviour. The NHS lists not being able to enjoy your free time, finding it hard to look after yourself, struggling with relationships, avoiding places or situations that make you anxious, and checking things over and over.",
+          "It's easy to explain these away as stress, being busy or just how you are. It's also easy to reach for a drink to take the edge off. The NHS advises against using alcohol, cigarettes, gambling or drugs to relieve anxiety, because they tend to make it worse in the long run."
+        ]
+      },
+      {
+        "heading": "Is It Normal Anxiety or an Anxiety Disorder?",
+        "paragraphs": [
+          "The NHS says most people feel anxious sometimes, and it doesn't always mean you have an anxiety disorder. The most common one is generalised anxiety disorder (GAD), where the main symptom is stress or worry that affects your daily life and is difficult to control.",
+          "It's more likely to be GAD if you feel anxious most of the time and it affects your everyday life. A GP may diagnose it if you've felt anxious a lot of the time for at least 6 months. GAD is more common in women than men, but that doesn't mean men should brush it off. Don't try to diagnose yourself: if you're worried, talk to a GP."
+        ]
+      },
+      {
+        "heading": "What Does a Panic Attack Feel Like?",
+        "paragraphs": [
+          "A panic attack is a sudden rush of intense fear. The NHS says symptoms can include a racing heartbeat, feeling faint, dizzy or light-headed, feeling that you're losing control, sweating, shaking, shortness of breath or breathing very quickly, tingling in your fingers or lips, and feeling sick.",
+          "A panic attack usually lasts 5 to 20 minutes. The NHS says they can be frightening, but they're not dangerous and should not harm you. If you get them often and out of the blue, it may be panic disorder, which is treatable. See a GP."
+        ]
+      },
+      {
+        "heading": "Is It Anxiety or Something With My Heart?",
+        "paragraphs": [
+          "Many anxiety symptoms, like chest pain, a racing heart and breathlessness, can also be signs of other conditions. Don't assume it's 'just anxiety', especially the first time.",
+          "Call 999 if you get chest pain that feels tight or like squeezing, or chest pain that spreads to your arms, neck or jaw, especially if you also feel short of breath, sick or sweaty. These can be signs of a heart attack. If you can't tell whether breathlessness is from anxiety, or you're worried about any other symptom, NHS Every Mind Matters says see a GP."
+        ]
+      },
+      {
+        "heading": "What Helps With Anxiety",
+        "paragraphs": [
+          "There's a lot you can do yourself. The NHS and Every Mind Matters suggest:"
+        ],
+        "bullets": [
+          "Talking to someone you trust about how you feel",
+          "Calming breathing exercises, mindfulness or relaxation when anxiety builds",
+          "Setting aside a short 'worry time' each day, so worries don't run all day",
+          "Keeping a diary to spot what triggers your anxiety",
+          "Facing fears gradually rather than avoiding them",
+          "Regular exercise, good sleep and a healthy diet",
+          "Not drinking lots of coffee, tea, cola or energy drinks",
+          "Trying NHS-recommended self-help books, online tools or courses based on CBT"
+        ]
+      },
+      {
+        "heading": "Treatment for Anxiety: Talking Therapies and Medicine",
+        "paragraphs": [
+          "If self-help isn't enough, treatment works. The NHS says a GP will usually suggest talking therapies before medicine. The most common is cognitive behavioural therapy (CBT), which helps you change the thoughts and habits that keep anxiety going. It can be one-to-one, in a group, by phone or video, or as an online course.",
+          "You don't have to wait for a GP. In England, if you're 18 or over (or 16 or over in some areas) and registered with a GP, you can refer yourself directly to an NHS talking therapies service. Search 'NHS talking therapies' on the NHS website to find your local service.",
+          "Medicine is also an option for some men. For GAD, the NHS names a type of antidepressant called an SSRI. Any medicine is something to discuss with your GP, who can explain the benefits and side effects."
+        ]
+      },
+      {
+        "heading": "When to See a GP",
+        "paragraphs": [
+          "The NHS says see a GP if you're struggling to cope with anxiety, fear or panic, or the things you're trying yourself aren't helping. Book in too if you've been diagnosed with anxiety and your treatment isn't working. If you can't get an appointment and anxiety is affecting your daily life, contact NHS 111."
+        ]
+      },
+      {
+        "heading": "If You're Struggling Right Now",
+        "paragraphs": [
+          "If you feel unable to cope or to keep yourself safe, please get support now. You won't be wasting anyone's time."
+        ],
+        "bullets": [
+          "Samaritans: call 116 123, free, 24 hours a day, 7 days a week",
+          "NHS 111: call 111 for urgent advice. In England, choose option 2 for urgent mental health support, any time of day",
+          "CALM (Campaign Against Living Miserably): call 0800 58 58 58, 5pm to midnight, every day",
+          "Call 999 or go to A&E if you or someone else is in immediate danger. Don't drive yourself; ask someone to take you or call an ambulance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "does-magnesium-help-you-sleep",
+    "publishOn": "2027-01-11",
+    "title": "Does Magnesium Help You Sleep? What the Evidence Really Says",
+    "metaTitle": "Does Magnesium Help You Sleep? What the Evidence Says | OptiMen Wellbeing",
+    "metaDescription": "Does magnesium help you sleep? What the research shows, which type to try, how much is safe in the UK, and what works better for poor sleep.",
+    "summary": "Magnesium is one of the most talked-about sleep supplements. The research is small and weak, though it hints at a modest effect. Here's what it shows, how much is safe, who should be careful, and the sleep habits that have far better evidence.",
+    "pillar": "sleep",
+    "pillarLabel": "Sleep",
+    "readTime": "6 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Supplements & Sleep Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "The evidence that magnesium helps you sleep is weak. A review of three small trials found people fell asleep about 17 minutes faster, but the studies were low quality.",
+      "Men aged 19 to 64 need about 300mg of magnesium a day, and most can get it from foods like spinach, nuts and wholemeal bread.",
+      "The NHS says 400mg or less a day from supplements is unlikely to cause harm. More than that can cause diarrhoea.",
+      "Check with a GP or pharmacist first if you have kidney disease or a heart rhythm problem, or take other medicines.",
+      "Regular sleep times, a dark, quiet bedroom and cutting caffeine and alcohol have better evidence than any supplement."
+    ],
+    "protocolSteps": [
+      "Start with the basics: the same wake-up time every day, an hour to wind down, and a dark, quiet bedroom.",
+      "Eat magnesium-rich foods such as spinach, nuts, wholemeal bread and fish before reaching for a supplement.",
+      "If you want to try a supplement, keep to 400mg a day or less and check the label for the amount of magnesium per dose.",
+      "Ask a pharmacist first if you take other medicines, or have kidney or heart problems.",
+      "Give it a few weeks. If your sleep hasn't changed, stop and spend the money elsewhere.",
+      "See a GP if poor sleep has lasted months, is affecting your days, or you snore loudly and someone has noticed pauses in your breathing."
+    ],
+    "references": [
+      "NHS: Vitamins and minerals, Others (magnesium), nhs.uk/conditions/vitamins-and-minerals/others (page last reviewed 3 August 2020).",
+      "NHS: Insomnia, nhs.uk/conditions/insomnia (page last reviewed 19 March 2024).",
+      "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complementary Medicine and Therapies, 2021; 21: 125 (correction published 2024).",
+      "Food Standards Scotland: Vitamins and minerals, magnesium, foodstandards.gov.scot.",
+      "UC Davis Health: Does magnesium help you sleep? A sleep doctor answers common questions (November 2026)."
+    ],
+    "sections": [
+      {
+        "heading": "Does Magnesium Help You Sleep? The Short Answer",
+        "paragraphs": [
+          "Does magnesium help you sleep? Possibly a little, but the evidence is much weaker than social media suggests. Magnesium has become one of the most popular sleep supplements around, sold as a natural way to switch off at night.",
+          "The best review of the research found only three small trials. Together they hint at a modest benefit, but the authors said the quality of the studies wasn't good enough for doctors to make firm recommendations. This guide explains what the research shows, how much magnesium is safe, and what's more likely to fix your sleep."
+        ]
+      },
+      {
+        "heading": "What Does Magnesium Do in the Body?",
+        "paragraphs": [
+          "Magnesium is a mineral your body needs every day. The NHS says it helps turn the food you eat into energy, and helps the parathyroid glands work normally. These glands make hormones that are important for bone health.",
+          "Food Standards Scotland adds that magnesium supports muscle and nerve function. That role in nerves and muscles is one reason people link it to relaxation and sleep, but a plausible idea isn't the same as proof that a supplement works."
+        ]
+      },
+      {
+        "heading": "What the Research on Magnesium and Sleep Shows",
+        "paragraphs": [
+          "In 2021, researchers pulled together the trials that compared magnesium tablets with a dummy pill in older adults with insomnia. They found just three, with 151 people in total, run in Iran, Germany and the USA.",
+          "On average, people taking magnesium fell asleep about 17 minutes faster than those on the dummy pill. Total sleep time went up by around 16 minutes, but that result could have been down to chance.",
+          "The bigger problem is quality. All three trials were at moderate to high risk of bias, and the evidence was rated low to very low. The authors concluded the research was too poor for doctors to make well-informed recommendations. They added that, because magnesium is cheap and widely available, the trials may support trying it for insomnia symptoms.",
+          "Two more things to bear in mind. These trials were in people aged roughly 50 and over with sleep problems, not younger men who sleep fairly well. And some used daily doses well above the 400mg the NHS says is unlikely to cause harm."
+        ]
+      },
+      {
+        "heading": "Which Type of Magnesium Is Best for Sleep?",
+        "paragraphs": [
+          "You'll see magnesium sold as glycinate, citrate, oxide, L-threonate and more. The trials above used magnesium oxide and magnesium citrate. There's very little good research comparing one form with another for sleep.",
+          "UC Davis Health, a US medical centre, says magnesium glycinate is gentle on the stomach, and that citrate can help with constipation but too much can cause diarrhoea. Treat claims that one form is 'the best for sleep' with caution. Whatever you choose, check the label for how much actual magnesium each dose contains, not just the weight of the whole compound."
+        ]
+      },
+      {
+        "heading": "How Much Magnesium Is Safe?",
+        "paragraphs": [
+          "The NHS says men aged 19 to 64 need 300mg of magnesium a day. If you take a supplement, it says having 400mg or less a day from supplements is unlikely to cause any harm.",
+          "Taking high doses, more than 400mg, for a short time can cause diarrhoea. The NHS also says there isn't enough evidence to know what taking high doses for a long time might do. So more isn't better. Stick to 400mg a day or less unless a doctor has told you otherwise."
+        ]
+      },
+      {
+        "heading": "When Should You Take Magnesium for Sleep?",
+        "paragraphs": [
+          "There's no strong evidence on timing. UC Davis Health suggests taking it 30 minutes to two hours before bed, and says it can take many weeks of regular use to notice any change.",
+          "A fair test is to take it consistently for a few weeks while keeping the rest of your routine the same. If you can't tell the difference, you probably don't need it."
+        ]
+      },
+      {
+        "heading": "Can You Get Enough Magnesium From Food?",
+        "paragraphs": [
+          "For most men, yes. The NHS says magnesium is found in a wide variety of foods. Good sources listed by the NHS and Food Standards Scotland include:"
+        ],
+        "bullets": [
+          "Spinach and other green leafy vegetables",
+          "Nuts",
+          "Wholemeal bread",
+          "Meat and fish",
+          "Dairy products"
+        ]
+      },
+      {
+        "heading": "Who Should Be Careful With Magnesium?",
+        "paragraphs": [
+          "Magnesium is safe for most people at sensible doses, but it isn't right for everyone. UC Davis Health says people with kidney disease, nerve or muscle disorders, or heart rhythm problems should be careful with magnesium supplements, and that magnesium can interact with some medicines.",
+          "If any of these apply, or you take regular medicines, ask a GP or pharmacist before you start. Stop taking it if it upsets your stomach."
+        ]
+      },
+      {
+        "heading": "What Works Better Than a Supplement for Sleep",
+        "paragraphs": [
+          "If you're sleeping badly, the habits the NHS recommends for insomnia have far better evidence than magnesium. They cost nothing, too:"
+        ],
+        "bullets": [
+          "Go to bed only when you're sleepy, and get up at the same time every day",
+          "Relax for at least an hour before bed",
+          "Keep your bedroom dark and quiet: blackout curtains or an eye mask can help",
+          "Exercise regularly during the day, but not in the 4 hours before bed",
+          "Don't have caffeine, alcohol or a cigarette for at least 6 hours before bed",
+          "Avoid screens right before bed, big late meals and daytime naps"
+        ]
+      },
+      {
+        "heading": "When to See a GP",
+        "paragraphs": [
+          "The NHS says see a GP if changing your sleeping habits hasn't helped, you've had trouble sleeping for months, or your insomnia is affecting your daily life in a way that makes it hard to cope. A GP may offer cognitive behavioural therapy (CBT) for insomnia, which tackles the thoughts and habits that keep you awake. GPs now rarely prescribe sleeping pills.",
+          "Book in sooner if you snore loudly and someone has noticed pauses in your breathing, or you make gasping or choking noises in your sleep. These can be signs of sleep apnoea, which is treatable. Don't drive if you're struggling to stay awake in the day.",
+          "If poor sleep is leaving you low or struggling to cope, call NHS 111, or call Samaritans free on 116 123, any time of day or night."
+        ]
+      }
+    ],
+    "affiliateCta": {
+      "url": "https://www.amazon.co.uk/s?k=blackout+sleep+mask&tag=insightdigita-21",
+      "label": "Compare blackout sleep masks on Amazon UK",
+      "note": "Affiliate link: as an Amazon Associate OptiMen Wellbeing earns from qualifying purchases, at no extra cost to you."
+    }
+  },
+  {
     "id": "prostate-cancer-symptoms",
     "publishOn": "2027-01-07",
     "title": "Prostate Cancer Symptoms: Early Signs, Who's at Risk and When to See a GP",
