@@ -91,6 +91,143 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "screen-time-rules-for-dads",
+    "publishOn": "2027-01-30",
+    "title": "Screen Time Rules for Busy Dads: What Works and What UK Advice Says",
+    "metaTitle": "Screen Time Rules for Busy Dads (UK) | OptiMen Wellbeing",
+    "metaDescription": "How much screen time should kids have? What UK guidance says by age, five simple house rules, the 2027 social media ban, and the free controls on your phone.",
+    "summary": "You get in from work, the kids are on a screen, and you're about to look at yours. If that sounds like your house, you're not failing. You just need a few rules that survive a busy week.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "6 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Family Health Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "For under-5s, UK guidance is specific: avoid screens under 2, except for shared activities, and aim for no more than an hour a day from 2 to 5.",
+      "For ages 5 to 18, there's no official daily limit yet. New government advice is due in early 2027.",
+      "Protect sleep, mealtimes, exercise and schoolwork first. Worry about the exact number of minutes second.",
+      "Your own phone counts. Rules stick better when they apply to everyone.",
+      "From 26 May 2027, under-16s are due to be banned from holding accounts on major social media platforms, if Parliament approves the rules."
+    ],
+    "protocolSteps": [
+      "Agree two rules tonight: no screens at the table, and none in the hour before bed.",
+      "Charge every phone and tablet outside the bedrooms overnight, including yours.",
+      "Pick one part of the day that's always phone-free for you too.",
+      "Switch on the free controls on your child's phone or tablet, and tell them what you've done and why.",
+      "If your child is under 16 and uses social media, talk now about what they'd miss and how they'd stay in touch with friends."
+    ],
+    "references": [
+      "Department for Education: New advice for parents on screen time for young children, March 2026, educationhub.blog.gov.uk.",
+      "PPC Land: report on the government's 17 December 2026 announcement about screen advice for ages 5 to 18 and smartphone guidance, ppc.land.",
+      "UK Chief Medical Officers: advice on children's screen and social media use, February 2019, as reported by News-Medical.",
+      "Royal College of Paediatrics and Child Health: Screen time parent fact sheet, 2019.",
+      "Ofcom: Children's media lives, May 2026, and Government announces regulations to raise the age for social media accounts to 16, December 2026, ofcom.org.uk.",
+      "NSPCC Learning: The social media ban, December 2026, learning.nspcc.org.uk.",
+      "Apple Support: Set up parental controls. Google For Families Help: Manage your child's screen time.",
+      "Zenvy: features and pricing pages, zenvy.io."
+    ],
+    "sections": [
+      {
+        "heading": "Screen Time Rules: The Short Answer",
+        "paragraphs": [
+          "The two rules that matter most are simple: no screens at the table, and none in the hour before bed. Get those working before you worry about counting minutes."
+        ]
+      },
+      {
+        "heading": "How Much Screen Time Is OK?",
+        "paragraphs": [
+          "UK advice depends on your child's age:"
+        ],
+        "bullets": [
+          "Under 2: avoid screen time, except for shared activities that get you talking and bonding",
+          "Ages 2 to 5: no more than an hour a day, with none at mealtimes or in the hour before bed",
+          "Ages 5 to 18: no official daily limit yet. New government advice is due in early 2027"
+        ]
+      },
+      {
+        "heading": "What Doctors Say to Look Out For",
+        "paragraphs": [
+          "In 2019 the UK's Chief Medical Officers advised keeping devices out of the bedroom at night, putting them away at mealtimes, and taking a break every couple of hours.",
+          "The Royal College of Paediatrics and Child Health suggests asking yourself four questions. If you're happy with the answers, you're probably doing fine. If not, start with the one that bothers you most."
+        ],
+        "bullets": [
+          "Is screen time under control in your house, for the adults too?",
+          "Does it get in the way of what your family wants to do?",
+          "Does it interfere with sleep?",
+          "Can you control snacking during screen time?"
+        ]
+      },
+      {
+        "heading": "Five Rules That Survive a Busy Week",
+        "paragraphs": [
+          "Agree the rules when everyone's calm, not halfway through an argument about a tablet. Then keep them consistent, and say well done when they're followed."
+        ],
+        "bullets": [
+          "No screens at the table. That includes yours",
+          "Screens off an hour before bed. Charge every phone and tablet outside the bedrooms overnight",
+          "Important things first. Homework, exercise and chores come before games and scrolling",
+          "Breaks built in. Get everyone up and moving at least every couple of hours",
+          "Same rules in both homes. If you share parenting with an ex, agree two or three basics you can both stick to"
+        ]
+      },
+      {
+        "heading": "Your Phone Counts Too",
+        "paragraphs": [
+          "It's hard to sell a rule you don't follow. Before you check a message in front of the kids, ask whether it can wait. If you work from your phone, say so: \"I'm answering one work message, then I'm all yours.\"",
+          "Pick one part of the day that's always phone-free. The first 20 minutes after you get home is a good place to start."
+        ]
+      },
+      {
+        "heading": "When Should They Get a Phone?",
+        "paragraphs": [
+          "Ofcom's 2026 research found 56% of 10-year-olds have their own phone, rising to 83% of 11-year-olds, around the start of secondary school. So the \"everyone else has one\" argument is partly true.",
+          "That doesn't mean you have to follow. The government has said it will consult on smartphone guidance for primary-age children. If they mainly need to call you, a basic phone does the job."
+        ]
+      },
+      {
+        "heading": "The Under-16s Social Media Ban",
+        "paragraphs": [
+          "The government put new rules before Parliament on 8 December 2026. If they're approved, restricted platforms must stop under-16s using them through an account from 26 May 2027.",
+          "Platforms expected to be covered include Instagram, TikTok, Snapchat, YouTube, Facebook and X. Ofcom is due to publish the full list by 7 May 2027. Messaging services such as WhatsApp aren't included.",
+          "If your child already uses these apps, talk about it now. Ask what they'd miss, and how they'd keep in touch with friends."
+        ]
+      },
+      {
+        "heading": "Start With the Free Controls on Your Phone",
+        "paragraphs": [
+          "You may not need to buy anything. Both main systems have their own controls. Tell your kids what you've switched on and why. Controls work best as a back-up to a conversation, not a replacement for one."
+        ],
+        "bullets": [
+          "iPhone and iPad: set up Family Sharing and a child account, then go to Settings and tap Family. You can set daily time allowances, schedule when apps are available, and approve downloads",
+          "Android: Google's Family Link app lets you set daily limits, lock a device and give bonus time"
+        ]
+      },
+      {
+        "heading": "If the Free Tools Aren't Enough",
+        "paragraphs": [
+          "A paid app may help if your family mixes iPhones and Android, or if you want chores and screen time in one place. Zenvy is one option. It lets you set app limits and bedtimes, and block apps until tasks are done. Kids earn points for tasks and can swap them for rewards or extra minutes. We haven't tested Zenvy ourselves.",
+          "Two things to know first. It needs a subscription after a 7-day free trial. It can also show you where your child is and where they've been, so read the privacy policy and tell your child before you switch that on.",
+          "This is an ad: the button below is an affiliate link, and OptiMen Wellbeing earns a commission if you subscribe through it, at no extra cost to you."
+        ],
+        "cta": {
+          "url": "https://www.awin1.com/cread.php?awinmid=132324&awinaffid=3124755",
+          "label": "See how Zenvy works (ad)"
+        }
+      },
+      {
+        "heading": "When to Ask for Help",
+        "paragraphs": [
+          "Talk to your GP or your child's school if screens are regularly costing them sleep, school or friendships, or if their behaviour or mood has changed and you're worried.",
+          "If they've seen something harmful or been contacted by a stranger, tell them they're not in trouble, keep the evidence and report it. Call 999 if a child is in immediate danger."
+        ]
+      }
+    ]
+  },
+  {
     "id": "travel-health-checklist-for-men",
     "publishOn": "2027-01-09",
     "title": "Travel Health Checklist for Men: What to Sort Before You Fly",

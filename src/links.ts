@@ -11,6 +11,7 @@ const RELATED: Record<string, string[]> = {
   'health-checks-for-men': ['nhs-health-check-at-40', 'psa-test-uk', 'how-to-check-your-testicles', 'prostate-health-what-every-man-should-know'],
   'nhs-health-check-at-40': ['health-checks-for-men', 'apob-vs-ldl-heart-health', 'psa-test-uk'],
   'travel-health-checklist-for-men': ['nhs-health-check-at-40', 'health-checks-for-men', '10-daily-habits-improve-mens-health', 'apob-vs-ldl-heart-health'],
+  'screen-time-rules-for-dads': ['why-do-i-wake-up-at-3am', '10-daily-habits-improve-mens-health', 'complete-guide-to-mens-wellbeing', 'health-checks-for-men'],
   'psa-test-uk': ['prostate-health-what-every-man-should-know', 'enlarged-prostate-symptoms-treatment', 'health-checks-for-men'],
   'whoop-vs-oura-men-over-40': ['whoop-5-review', 'oura-ring-5-review', 'why-do-i-wake-up-at-3am', 'zone-2-aerobic-engine-guide'],
   'sauna-benefits-for-men': ['home-sauna-options-review', 'cold-plunge-tub-review', 'zone-2-aerobic-engine-guide'],
