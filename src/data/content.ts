@@ -91,6 +91,146 @@ export const PILLARS: Record<string, PillarInfo> = {
 
 export const ALL_ARTICLES: Article[] = [
   {
+    "id": "travel-health-checklist-for-men",
+    "publishOn": "2027-01-09",
+    "title": "Travel Health Checklist for Men: What to Sort Before You Fly",
+    "metaTitle": "Travel Health Checklist for Men (UK) | OptiMen Wellbeing",
+    "metaDescription": "Vaccines, medicines, insurance, sun and stomach bugs: a plain-English travel health checklist for UK men, from 6 weeks before you go to after you're home.",
+    "summary": "Most of us check the passport and the weather, then hope for the best on health. A little planning covers most of what goes wrong. Here's what to sort, from 6 weeks before you go to after you're home.",
+    "pillar": "health",
+    "pillarLabel": "Men's Health",
+    "readTime": "6 min read",
+    "publishedDate": "January 2027",
+    "author": {
+      "name": "OptiMen Health Research Desk",
+      "credentials": "Travel Health Synthesis",
+      "role": "Evidence Review Team"
+    },
+    "keyTakeaways": [
+      "Speak to a travel clinic, pharmacist or GP at least 4 to 6 weeks before you travel. If you've left it late, still go.",
+      "Keep medicines in their original packaging in your hand luggage, with a copy of your prescription.",
+      "A UK GHIC card is free, but it doesn't replace travel insurance.",
+      "On journeys of 4 hours or more, move about, drink water and skip the alcohol.",
+      "If you get a fever after visiting a malaria area, get medical help straight away, even up to a year later."
+    ],
+    "protocolSteps": [
+      "Look up your destination on TravelHealthPro and book travel health advice at least 4 to 6 weeks before you go.",
+      "Order repeat prescriptions early and check your medicines are legal where you're going.",
+      "Buy travel insurance for the whole trip, declare existing conditions, and apply for a free UK GHIC if it covers your destination.",
+      "Pack medicines in your hand luggage, plus rehydration sachets, sunscreen and insect repellent.",
+      "Save your insurer's emergency number, the local emergency number and a list of your medicines, on your phone and on paper.",
+      "Once you're home, get any fever, lasting diarrhoea or painful, swollen leg checked, and say where you've been."
+    ],
+    "references": [
+      "NHS: Travel vaccinations, nhs.uk/vaccinations/travel-vaccinations.",
+      "NHS: Applying for healthcare cover abroad (GHIC and EHIC), nhs.uk.",
+      "NHS: Sunscreen and sun safety, nhs.uk.",
+      "NHS 111 Wales: DVT (deep vein thrombosis), 111.wales.nhs.uk.",
+      "TravelHealthPro (NaTHNaC): General advice for travellers, Medicines and travel, Malaria, Travellers' diarrhoea, Food and water hygiene, and The Gambia, travelhealthpro.org.uk.",
+      "GOV.UK: Hand luggage restrictions at UK airports, essential medicines and medical equipment.",
+      "TechRadar: Simbye eSIM review, December 2026, and Trustpilot customer reviews of Simbye."
+    ],
+    "sections": [
+      {
+        "heading": "What to Sort First: The Short Answer",
+        "paragraphs": [
+          "The one job with a deadline is travel vaccines. The NHS says to get advice at least 4 to 6 weeks before you travel, because some vaccines need more than one dose or take time to work. After that, sort your medicines, your insurance and what goes in your bag."
+        ]
+      },
+      {
+        "heading": "4 to 6 Weeks Before: Vaccines and Malaria",
+        "paragraphs": [
+          "Look up your destination on TravelHealthPro, the UK's travel health site. It lists the vaccines and malaria advice for each country. Then book in with a travel clinic, pharmacist or GP surgery.",
+          "Some vaccines are free on the NHS, after a risk assessment at a GP surgery. These cover cholera, hepatitis A, typhoid, and polio (given as a combined jab). Others, including yellow fever, rabies and hepatitis B, usually have to be paid for.",
+          "Take The Gambia as an example. TravelHealthPro says malaria risk there is high, so antimalarial tablets are recommended. It also recommends hepatitis A, typhoid, tetanus and yellow fever vaccines for most travellers. You wouldn't guess that from a beach holiday brochure.",
+          "Left it late? Go anyway. Some vaccines and malaria tablets can still be given shortly before you leave."
+        ]
+      },
+      {
+        "heading": "2 to 4 Weeks Before: Medicines and Check-Ups",
+        "paragraphs": [
+          "Sort these while there's still time to fix a problem:"
+        ],
+        "bullets": [
+          "Order repeat prescriptions early, and take enough to cover delays",
+          "Check your medicines are legal where you're going by asking the country's embassy. Cannabis-based products and CBD are restricted in many countries",
+          "Ask your prescriber for a letter if you take a controlled drug or an injectable medicine. For 3 months' supply or more of a controlled drug, you may need a licence",
+          "If you have a heart condition, recent surgery or new symptoms, ask your GP whether you're fit to travel",
+          "Aged 40 to 74 and living in England? See whether you're due a free check in our guide, NHS Health Check at 40"
+        ]
+      },
+      {
+        "heading": "Insurance and the Free GHIC Card",
+        "paragraphs": [
+          "Buy travel insurance that covers the whole trip, and declare any existing conditions.",
+          "The UK Global Health Insurance Card (GHIC) is free. It gives you state healthcare in the EU and some other countries, on the same terms as a local. It won't pay for private care or a flight home, so it isn't a replacement for insurance. Apply through the NHS website, because unofficial sites may charge you."
+        ]
+      },
+      {
+        "heading": "What to Pack",
+        "paragraphs": [
+          "Keep medicines in their original packaging. Put them in your hand luggage, with some spare in the hold in case a bag goes missing."
+        ],
+        "bullets": [
+          "Your prescription medicines and a copy of your prescription. At UK airports, you need proof for liquid medicines over 100ml",
+          "Pain relief, plasters, antiseptic, dressings, tape, tweezers and a thermometer",
+          "Oral rehydration sachets and diarrhoea tablets",
+          "Sunscreen of at least SPF 30, with a high UVA star rating",
+          "Insect repellent containing DEET, if you're going somewhere with biting insects",
+          "Condoms"
+        ]
+      },
+      {
+        "heading": "Stay Connected, So You Can Get Help",
+        "paragraphs": [
+          "Having data abroad means you can find a clinic, call up your insurance details and translate a medicine label. Check what your own network charges for roaming first, as it may already cover you.",
+          "If it doesn't, a travel eSIM is a digital SIM you set up before you leave. Simbye sells them for more than 190 countries. Your phone needs to support eSIM and be unlocked. Plans come in fixed lengths, so check one fits your trip. Most customer reviews are positive, but some report connection problems, so save your key details offline as well. We haven't tested it ourselves.",
+          "The button below is an affiliate link. If you buy through it, OptiMen Wellbeing earns a commission at no extra cost to you."
+        ],
+        "cta": {
+          "url": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3124755&ued=http%3A%2F%2Fsimbye.com%2F",
+          "label": "See Simbye eSIM plans (ad)"
+        }
+      },
+      {
+        "heading": "On the Journey: Lower Your Clot Risk",
+        "paragraphs": [
+          "Sitting still for 4 hours or more, by plane, car or train, can raise your risk of a blood clot in the leg, called deep vein thrombosis (DVT). Wear loose clothes, drink plenty of water, avoid alcohol and walk around when you can.",
+          "If you've had a clot before, or have been told you're at higher risk, speak to your GP before you travel."
+        ]
+      },
+      {
+        "heading": "While You're There: Sun, Food and Bites",
+        "paragraphs": [
+          "Sun: use plenty of sunscreen. It takes 6 to 8 teaspoons to cover an adult's whole body. Reapply every 2 hours and after swimming. Don't forget your scalp and ears if your hair is thin or short.",
+          "Food and water: wash your hands before eating. Where the water isn't safe, avoid tap water and ice, and don't brush your teeth with it.",
+          "If you get diarrhoea, keep drinking. Loperamide can help adults with mild to moderate symptoms for up to 2 days. Don't take it if you have a high fever, blood or mucus in your poo, severe tummy pain or inflammatory bowel disease.",
+          "Bites: cover up, use repellent and sleep under a treated net where malaria is a risk. Take antimalarials exactly as directed, including after you get home if you're told to."
+        ]
+      },
+      {
+        "heading": "Alcohol and Roads",
+        "paragraphs": [
+          "Road accidents are a common travel risk, and drinking makes injuries more likely. It can also lead your insurer to reject a claim. Stick to branded drinks from licensed venues, because of the risk of methanol poisoning."
+        ]
+      },
+      {
+        "heading": "Once You're Home",
+        "paragraphs": [
+          "See a doctor if diarrhoea hasn't improved within 3 days, and tell them where you've been. Get any new or changing mole checked too."
+        ]
+      },
+      {
+        "heading": "When to Get Help Fast",
+        "paragraphs": [
+          "Get medical help immediately if you have a fever during a trip to a malaria area, or up to a year afterwards. Do the same for diarrhoea with a temperature of 38°C or more, blood, severe tummy pain or confusion.",
+          "Call NHS 111 or get an urgent GP appointment for throbbing pain or swelling in one leg, usually the calf or thigh.",
+          "Call 999 or go to A&E if you have those leg symptoms with breathlessness or chest pain. If you're abroad, call the local emergency number."
+        ]
+      }
+    ]
+  },
+  {
     "id": "anxiety-symptoms-in-men",
     "publishOn": "2027-01-14",
     "title": "Anxiety Symptoms in Men: The Signs to Look Out For and What Helps",
