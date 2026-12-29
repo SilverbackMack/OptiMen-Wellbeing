@@ -185,7 +185,7 @@ export const ALL_ARTICLES: Article[] = [
         "paragraphs": [
           "Having data abroad means you can find a clinic, call up your insurance details and translate a medicine label. Check what your own network charges for roaming first, as it may already cover you.",
           "If it doesn't, a travel eSIM is a digital SIM you set up before you leave. Simbye sells them for more than 190 countries. Your phone needs to support eSIM and be unlocked. Plans come in fixed lengths, so check one fits your trip. Most customer reviews are positive, but some report connection problems, so save your key details offline as well. We haven't tested it ourselves.",
-          "The button below is an affiliate link. If you buy through it, OptiMen Wellbeing earns a commission at no extra cost to you."
+          "Our readers get 15% off Simbye eSIMs with the code INSIGHT15, on simbye.com or in the Simbye app. This is an ad: the button below is an affiliate link, and OptiMen Wellbeing earns a commission if you buy through it or use the code, at no extra cost to you."
         ],
         "cta": {
           "url": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3124755&ued=http%3A%2F%2Fsimbye.com%2F",
