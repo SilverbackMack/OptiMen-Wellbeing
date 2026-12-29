@@ -42,6 +42,7 @@ const BY_ID: Record<string, string> = {
   // Guides
   'nhs-health-check-at-40': gp,
   'travel-health-checklist-for-men': family,
+  'screen-time-rules-for-dads': family,
   'psa-test-uk': bloodtest,
   'whoop-vs-oura-men-over-40': wearable,
   'health-checks-for-men': gp,
