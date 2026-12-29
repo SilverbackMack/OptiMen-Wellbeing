@@ -41,6 +41,7 @@ export const MINDSET_IMAGE = mindset;
 const BY_ID: Record<string, string> = {
   // Guides
   'nhs-health-check-at-40': gp,
+  'travel-health-checklist-for-men': family,
   'psa-test-uk': bloodtest,
   'whoop-vs-oura-men-over-40': wearable,
   'health-checks-for-men': gp,
